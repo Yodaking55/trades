@@ -1,0 +1,252 @@
+[
+  {
+    "_id": {
+      "$oid": "68d2ab3cfd207fd47b4782c0"
+    },
+    "name": "1 Day AI Trading",
+    "duration": 1,
+    "minAmount": 2000,
+    "maxAmount": 18000,
+    "dailyIncomeMin": 0.65,
+    "dailyIncomeMax": 0.8,
+    "arbitrageCoinTypes": [
+      {
+        "symbol": "BTC",
+        "color": "#f7931a",
+        "_id": {
+          "$oid": "68d2ab3cfd207fd47b4782c1"
+        }
+      }
+    ],
+    "hostingAmount": {
+      "minimum": 2000
+    },
+    "description": "High-frequency AI trading with daily returns. Perfect for short-term investments.",
+    "isActive": true,
+    "riskLevel": "low",
+    "totalInvestments": 2000,
+    "totalProfit": 0,
+    "activeInvestors": 1,
+    "createdAt": {
+      "$date": "2025-09-23T14:14:20.138Z"
+    },
+    "__v": 0,
+    "updatedAt": {
+      "$date": "2025-09-24T06:58:55.175Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68d2ab3cfd207fd47b4782c2"
+    },
+    "name": "5 Days AI Trading",
+    "duration": 5,
+    "minAmount": 18000,
+    "maxAmount": 50000,
+    "dailyIncomeMin": 0.8,
+    "dailyIncomeMax": 1,
+    "arbitrageCoinTypes": [
+      {
+        "symbol": "BTC",
+        "color": "#f7931a",
+        "_id": {
+          "$oid": "68d2ab3cfd207fd47b4782c3"
+        }
+      },
+      {
+        "symbol": "ETH",
+        "color": "#627eea",
+        "_id": {
+          "$oid": "68d2ab3cfd207fd47b4782c4"
+        }
+      }
+    ],
+    "hostingAmount": {
+      "minimum": 18000
+    },
+    "description": "Enhanced AI strategies for medium-term gains with improved returns.",
+    "isActive": true,
+    "riskLevel": "medium",
+    "totalInvestments": 0,
+    "totalProfit": 0,
+    "activeInvestors": 0,
+    "createdAt": {
+      "$date": "2025-09-23T14:14:20.140Z"
+    },
+    "__v": 0,
+    "updatedAt": {
+      "$date": "2025-09-23T14:14:20.152Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68d2ab3cfd207fd47b4782c5"
+    },
+    "name": "30 Days AI Trading",
+    "duration": 30,
+    "minAmount": 50000,
+    "maxAmount": 100000,
+    "dailyIncomeMin": 1,
+    "dailyIncomeMax": 1.5,
+    "arbitrageCoinTypes": [
+      {
+        "symbol": "BTC",
+        "color": "#f7931a",
+        "_id": {
+          "$oid": "68d2ab3cfd207fd47b4782c6"
+        }
+      },
+      {
+        "symbol": "ETH",
+        "color": "#627eea",
+        "_id": {
+          "$oid": "68d2ab3cfd207fd47b4782c7"
+        }
+      },
+      {
+        "symbol": "BNB",
+        "color": "#f3ba2f",
+        "_id": {
+          "$oid": "68d2ab3cfd207fd47b4782c8"
+        }
+      }
+    ],
+    "hostingAmount": {
+      "minimum": 50000
+    },
+    "description": "Advanced AI algorithms for substantial monthly returns with diversified portfolio.",
+    "isActive": true,
+    "riskLevel": "medium",
+    "totalInvestments": 0,
+    "totalProfit": 0,
+    "activeInvestors": 0,
+    "createdAt": {
+      "$date": "2025-09-23T14:14:20.142Z"
+    },
+    "__v": 0,
+    "updatedAt": {
+      "$date": "2025-09-23T14:14:20.152Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68d2ab3cfd207fd47b4782c9"
+    },
+    "name": "90 Days AI Trading",
+    "duration": 90,
+    "minAmount": 100000,
+    "maxAmount": 300000,
+    "dailyIncomeMin": 1.5,
+    "dailyIncomeMax": 2,
+    "arbitrageCoinTypes": [
+      {
+        "symbol": "BTC",
+        "color": "#f7931a",
+        "_id": {
+          "$oid": "68d2ab3cfd207fd47b4782ca"
+        }
+      },
+      {
+        "symbol": "ETH",
+        "color": "#627eea",
+        "_id": {
+          "$oid": "68d2ab3cfd207fd47b4782cb"
+        }
+      },
+      {
+        "symbol": "BNB",
+        "color": "#f3ba2f",
+        "_id": {
+          "$oid": "68d2ab3cfd207fd47b4782cc"
+        }
+      },
+      {
+        "symbol": "ADA",
+        "color": "#0033ad",
+        "_id": {
+          "$oid": "68d2ab3cfd207fd47b4782cd"
+        }
+      }
+    ],
+    "hostingAmount": {
+      "minimum": 100000
+    },
+    "description": "Premium AI trading with maximum diversification and higher returns over 3 months.",
+    "isActive": true,
+    "riskLevel": "high",
+    "totalInvestments": 0,
+    "totalProfit": 0,
+    "activeInvestors": 0,
+    "createdAt": {
+      "$date": "2025-09-23T14:14:20.143Z"
+    },
+    "__v": 0,
+    "updatedAt": {
+      "$date": "2025-09-23T14:14:20.152Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68d2ab3cfd207fd47b4782ce"
+    },
+    "name": "120 Days AI Trading",
+    "duration": 120,
+    "minAmount": 300000,
+    "maxAmount": 900000,
+    "dailyIncomeMin": 2,
+    "dailyIncomeMax": 3.5,
+    "arbitrageCoinTypes": [
+      {
+        "symbol": "BTC",
+        "color": "#f7931a",
+        "_id": {
+          "$oid": "68d2ab3cfd207fd47b4782cf"
+        }
+      },
+      {
+        "symbol": "ETH",
+        "color": "#627eea",
+        "_id": {
+          "$oid": "68d2ab3cfd207fd47b4782d0"
+        }
+      },
+      {
+        "symbol": "BNB",
+        "color": "#f3ba2f",
+        "_id": {
+          "$oid": "68d2ab3cfd207fd47b4782d1"
+        }
+      },
+      {
+        "symbol": "ADA",
+        "color": "#0033ad",
+        "_id": {
+          "$oid": "68d2ab3cfd207fd47b4782d2"
+        }
+      },
+      {
+        "symbol": "SOL",
+        "color": "#9945ff",
+        "_id": {
+          "$oid": "68d2ab3cfd207fd47b4782d3"
+        }
+      }
+    ],
+    "hostingAmount": {
+      "minimum": 300000
+    },
+    "description": "Elite AI trading program with the highest returns and full cryptocurrency diversification.",
+    "isActive": true,
+    "riskLevel": "high",
+    "totalInvestments": 0,
+    "totalProfit": 0,
+    "activeInvestors": 0,
+    "createdAt": {
+      "$date": "2025-09-23T14:14:20.144Z"
+    },
+    "__v": 0,
+    "updatedAt": {
+      "$date": "2025-09-23T14:14:20.152Z"
+    }
+  }
+]

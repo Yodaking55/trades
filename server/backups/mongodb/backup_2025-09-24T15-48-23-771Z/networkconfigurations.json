@@ -1,0 +1,230 @@
+[
+  {
+    "_id": {
+      "$oid": "68d158ebbcb355fcb09e67bd"
+    },
+    "network": "ethereum",
+    "__v": 0,
+    "chainId": 1,
+    "confirmationRequirements": {
+      "deposit": 12,
+      "withdrawal": 6
+    },
+    "explorerUrl": "https://etherscan.io",
+    "fees": {
+      "deposit": 0,
+      "withdrawal": 0.001,
+      "gasPrice": "20000000000"
+    },
+    "isActive": true,
+    "name": "Ethereum",
+    "rpcUrl": "https://mainnet.infura.io/v3/your-key",
+    "supportedTokens": [
+      {
+        "symbol": "ETH",
+        "name": "Ethereum",
+        "decimals": 18,
+        "isActive": true,
+        "_id": {
+          "$oid": "68d158eb81b9fd9ae41f5685"
+        }
+      },
+      {
+        "symbol": "USDT",
+        "name": "Tether USD",
+        "contractAddress": "0xdAC17F958D2ee523a2206206994597C13D831ec7",
+        "decimals": 6,
+        "isActive": true,
+        "_id": {
+          "$oid": "68d158eb81b9fd9ae41f5686"
+        }
+      },
+      {
+        "symbol": "USDC",
+        "name": "USD Coin",
+        "contractAddress": "0xA0b86a33E6441e2e06ec0B20F6F68F7a22dd0e16",
+        "decimals": 6,
+        "isActive": true,
+        "_id": {
+          "$oid": "68d158eb81b9fd9ae41f5687"
+        }
+      }
+    ],
+    "symbol": "ETH",
+    "updatedAt": {
+      "$date": "2025-09-22T14:10:51.138Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68d158ebbcb355fcb09e67be"
+    },
+    "network": "polygon",
+    "__v": 0,
+    "chainId": 137,
+    "confirmationRequirements": {
+      "deposit": 20,
+      "withdrawal": 10
+    },
+    "explorerUrl": "https://polygonscan.com",
+    "fees": {
+      "deposit": 0,
+      "withdrawal": 0.001,
+      "gasPrice": "30000000000"
+    },
+    "isActive": true,
+    "name": "Polygon",
+    "rpcUrl": "https://polygon-mainnet.infura.io/v3/your-key",
+    "supportedTokens": [
+      {
+        "symbol": "POL",
+        "name": "Polygon",
+        "decimals": 18,
+        "isActive": true,
+        "_id": {
+          "$oid": "68d158eb81b9fd9ae41f568c"
+        }
+      },
+      {
+        "symbol": "USDT",
+        "name": "Tether USD",
+        "contractAddress": "0xc2132D05D31c914a87C6611C10748AEb04B58e8F",
+        "decimals": 6,
+        "isActive": true,
+        "_id": {
+          "$oid": "68d158eb81b9fd9ae41f568d"
+        }
+      }
+    ],
+    "symbol": "POL",
+    "updatedAt": {
+      "$date": "2025-09-22T14:10:51.151Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68d158ebbcb355fcb09e67bf"
+    },
+    "network": "bsc",
+    "__v": 0,
+    "chainId": 56,
+    "confirmationRequirements": {
+      "deposit": 15,
+      "withdrawal": 8
+    },
+    "explorerUrl": "https://bscscan.com",
+    "fees": {
+      "deposit": 0,
+      "withdrawal": 0.001,
+      "gasPrice": "5000000000"
+    },
+    "isActive": true,
+    "name": "Binance Smart Chain",
+    "rpcUrl": "https://bsc-dataseed1.binance.org/",
+    "supportedTokens": [
+      {
+        "symbol": "BNB",
+        "name": "Binance Coin",
+        "decimals": 18,
+        "isActive": true,
+        "_id": {
+          "$oid": "68d158eb81b9fd9ae41f5691"
+        }
+      },
+      {
+        "symbol": "USDT",
+        "name": "Tether USD",
+        "contractAddress": "0x55d398326f99059fF775485246999027B3197955",
+        "decimals": 18,
+        "isActive": true,
+        "_id": {
+          "$oid": "68d158eb81b9fd9ae41f5692"
+        }
+      }
+    ],
+    "symbol": "BNB",
+    "updatedAt": {
+      "$date": "2025-09-22T14:10:51.160Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68d158ebbcb355fcb09e67c0"
+    },
+    "network": "solana",
+    "__v": 0,
+    "chainId": null,
+    "confirmationRequirements": {
+      "deposit": 32,
+      "withdrawal": 16
+    },
+    "explorerUrl": "https://explorer.solana.com",
+    "fees": {
+      "deposit": 0,
+      "withdrawal": 0.001
+    },
+    "isActive": true,
+    "name": "Solana",
+    "rpcUrl": "https://api.mainnet-beta.solana.com",
+    "supportedTokens": [
+      {
+        "symbol": "SOL",
+        "name": "Solana",
+        "decimals": 9,
+        "isActive": true,
+        "_id": {
+          "$oid": "68d158eb81b9fd9ae41f5696"
+        }
+      }
+    ],
+    "symbol": "SOL",
+    "updatedAt": {
+      "$date": "2025-09-22T14:10:51.168Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68d158ebbcb355fcb09e67c1"
+    },
+    "network": "tron",
+    "__v": 0,
+    "chainId": null,
+    "confirmationRequirements": {
+      "deposit": 19,
+      "withdrawal": 10
+    },
+    "explorerUrl": "https://tronscan.org",
+    "fees": {
+      "deposit": 0,
+      "withdrawal": 1
+    },
+    "isActive": true,
+    "name": "Tron",
+    "rpcUrl": "https://api.trongrid.io",
+    "supportedTokens": [
+      {
+        "symbol": "TRON",
+        "name": "Tron",
+        "decimals": 6,
+        "isActive": true,
+        "_id": {
+          "$oid": "68d158eb81b9fd9ae41f5699"
+        }
+      },
+      {
+        "symbol": "USDT",
+        "name": "Tether USD",
+        "contractAddress": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
+        "decimals": 6,
+        "isActive": true,
+        "_id": {
+          "$oid": "68d158eb81b9fd9ae41f569a"
+        }
+      }
+    ],
+    "symbol": "TRON",
+    "updatedAt": {
+      "$date": "2025-09-22T14:10:51.177Z"
+    }
+  }
+]

@@ -1,0 +1,49 @@
+{
+  "name": "quotetrader-server",
+  "version": "1.0.0",
+  "description": "QuoteTrader Backend API",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "jest",
+    "seed": "node src/scripts/seedDatabase.js",
+    "test-db": "node src/scripts/testConnection.js",
+    "setup-db": "./seed.sh",
+    "db:backup": "node scripts/mongodb/backup_mongodb.js",
+    "db:restore": "node scripts/mongodb/restore.js",
+    "db:health": "node scripts/mongodb/000_mongodb_health_check.js",
+    "db:setup-complete": "node scripts/mongodb/setup_complete_database.js",
+    "db:run-all": "node scripts/mongodb/run_all_mongodb_scripts.js",
+    "db:maintenance": "node scripts/mongodb/999_cleanup_and_maintenance.js"
+  },
+  "dependencies": {
+    "@google-cloud/storage": "^7.17.1",
+    "axios": "^1.12.2",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "crypto": "^1.0.1",
+    "dotenv": "^16.3.1",
+    "ethers": "^6.8.1",
+    "express": "^4.18.2",
+    "google-auth-library": "^10.3.0",
+    "helmet": "^7.1.0",
+    "joi": "^17.11.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.0.3",
+    "multer": "^2.0.2",
+    "node-cron": "^3.0.3",
+    "nodemailer": "^6.9.7",
+    "qrcode": "^1.5.4",
+    "rate-limiter-flexible": "^7.3.1",
+    "socket.io": "^4.7.4",
+    "winston": "^3.11.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

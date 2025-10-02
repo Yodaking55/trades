@@ -1,0 +1,27 @@
+[
+  {
+    "_id": {
+      "$oid": "68d158eb81b9fd9ae41f56a1"
+    },
+    "userId": {
+      "$oid": "68d158e781b9fd9ae41f55bf"
+    },
+    "walletId": {
+      "$oid": "68d158e781b9fd9ae41f55da"
+    },
+    "network": "ethereum",
+    "address": "0x15d6f08db227b",
+    "currency": "ETH",
+    "isActive": true,
+    "transactionCount": 0,
+    "totalDeposited": 0,
+    "metadata": {
+      "derivationPath": "m/44'/60'/0'/0/206",
+      "networkId": "ethereum"
+    },
+    "generatedAt": {
+      "$date": "2025-09-22T14:10:51.207Z"
+    },
+    "__v": 0
+  }
+]

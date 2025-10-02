@@ -1,0 +1,48 @@
+[
+  {
+    "_id": {
+      "$oid": "68d158edbcb355fcb09e67cf"
+    },
+    "date": {
+      "$date": "2025-09-22T00:00:00Z"
+    },
+    "__v": 0,
+    "activeQuotes": 13,
+    "activeUsers24h": 0,
+    "binaryTrading": {
+      "trades": 0,
+      "users": 0,
+      "volume": 0
+    },
+    "createdAt": {
+      "$date": "2025-09-22T14:10:53.728Z"
+    },
+    "deposits24h": 0,
+    "futuresTrading": {
+      "trades": 0,
+      "users": 0,
+      "volume": 0
+    },
+    "newQuotes24h": 0,
+    "newUsers24h": 0,
+    "platformRevenue": 0,
+    "spotTrading": {
+      "trades": 0,
+      "users": 0,
+      "volume": 0
+    },
+    "topQuotesByVolume": [],
+    "topTradersByPnL": [],
+    "topTradersByVolume": [],
+    "totalDeposits": 0,
+    "totalQuotes": 13,
+    "totalTrades": 0,
+    "totalUsers": 0,
+    "totalVolume": 0,
+    "totalWithdrawals": 0,
+    "trades24h": 0,
+    "verifiedUsers": 0,
+    "volume24h": 0,
+    "withdrawals24h": 0
+  }
+]

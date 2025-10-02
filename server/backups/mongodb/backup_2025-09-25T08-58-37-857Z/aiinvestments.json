@@ -1,0 +1,47 @@
+[
+  {
+    "_id": {
+      "$oid": "68d396ae6ea8b13f25a571d7"
+    },
+    "userId": {
+      "$oid": "68d237d70e1546e5b67b8fa6"
+    },
+    "planId": {
+      "$oid": "68d2ab3cfd207fd47b4782c0"
+    },
+    "amount": 2000,
+    "walletType": "demo",
+    "status": "active",
+    "endDate": {
+      "$date": "2025-09-25T06:58:54.327Z"
+    },
+    "totalProfit": 0,
+    "currentValue": 2000,
+    "totalReturn": 0,
+    "totalReturnPercentage": 0,
+    "averageDailyReturn": 0,
+    "autoReinvest": false,
+    "reinvestPercentage": 0,
+    "aiPerformance": {
+      "accuracy": 0,
+      "totalTrades": 0,
+      "winningTrades": 0,
+      "losingTrades": 0
+    },
+    "startDate": {
+      "$date": "2025-09-24T06:58:54.330Z"
+    },
+    "dailyProfits": [],
+    "trades": [],
+    "lastProfitCalculation": {
+      "$date": "2025-09-24T06:58:54.331Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-24T06:58:54.333Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-24T06:58:54.333Z"
+    },
+    "__v": 0
+  }
+]

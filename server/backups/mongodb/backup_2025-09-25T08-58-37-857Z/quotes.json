@@ -1,0 +1,522 @@
+[
+  {
+    "_id": {
+      "$oid": "68d158e781b9fd9ae41f55cb"
+    },
+    "symbol": "STEVE001",
+    "text": "The only way to do great work is to love what you do.",
+    "author": "Steve Jobs",
+    "category": "motivation",
+    "tags": [
+      "work",
+      "passion",
+      "success"
+    ],
+    "currentPrice": 12.17,
+    "previousPrice": 12.12,
+    "priceChange24h": 0.05000000000000071,
+    "priceChangePercent24h": 0.4125412541254184,
+    "volume24h": 1234567,
+    "marketCap": 12170000,
+    "totalSupply": 1000000,
+    "circulatingSupply": 1000000,
+    "popularity": 95,
+    "sentiment": "neutral",
+    "isActive": true,
+    "isFeatured": false,
+    "isVerified": false,
+    "totalTrades": 0,
+    "totalVolume": 0,
+    "uniqueTraders": 0,
+    "lastPriceUpdate": {
+      "$date": "2025-09-25T08:58:43.569Z"
+    },
+    "__v": 0,
+    "createdAt": {
+      "$date": "2025-09-22T14:10:47.533Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-25T08:58:43.569Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68d158e781b9fd9ae41f55ce"
+    },
+    "symbol": "BEZOS001",
+    "text": "I knew that if I failed I wouldn't regret that, but I knew the one thing I might regret is not trying.",
+    "author": "Jeff Bezos",
+    "category": "business",
+    "tags": [
+      "risk",
+      "regret",
+      "trying"
+    ],
+    "currentPrice": 48.8,
+    "previousPrice": 48.51,
+    "priceChange24h": 0.28999999999999915,
+    "priceChangePercent24h": 0.5978148835291676,
+    "volume24h": 1567890,
+    "marketCap": 48800000,
+    "totalSupply": 1000000,
+    "circulatingSupply": 1000000,
+    "popularity": 85,
+    "sentiment": "neutral",
+    "isActive": true,
+    "isFeatured": false,
+    "isVerified": false,
+    "totalTrades": 0,
+    "totalVolume": 0,
+    "uniqueTraders": 0,
+    "lastPriceUpdate": {
+      "$date": "2025-09-25T08:58:44.340Z"
+    },
+    "__v": 0,
+    "createdAt": {
+      "$date": "2025-09-22T14:10:47.534Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-25T08:58:44.340Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68d158e781b9fd9ae41f55d5"
+    },
+    "symbol": "BTC/USDT",
+    "text": "Bitcoin - Digital Gold",
+    "author": "Satoshi Nakamoto",
+    "category": "innovation",
+    "tags": [
+      "bitcoin",
+      "crypto",
+      "digital-gold"
+    ],
+    "currentPrice": 1003.84,
+    "previousPrice": 1002.72,
+    "priceChange24h": 1.1200000000000045,
+    "priceChangePercent24h": 0.11169618637306572,
+    "volume24h": 28500000000,
+    "marketCap": 19775648000,
+    "totalSupply": 1000000,
+    "circulatingSupply": 19700000,
+    "popularity": 100,
+    "sentiment": "neutral",
+    "isActive": true,
+    "isFeatured": false,
+    "isVerified": false,
+    "totalTrades": 0,
+    "totalVolume": 0,
+    "uniqueTraders": 0,
+    "lastPriceUpdate": {
+      "$date": "2025-09-25T08:58:43.820Z"
+    },
+    "__v": 0,
+    "createdAt": {
+      "$date": "2025-09-22T14:10:47.534Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-25T08:58:43.821Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68d158e781b9fd9ae41f55d6"
+    },
+    "symbol": "ETH/USDT",
+    "text": "Ethereum - World Computer",
+    "author": "Vitalik Buterin",
+    "category": "innovation",
+    "tags": [
+      "ethereum",
+      "smart-contracts",
+      "defi"
+    ],
+    "currentPrice": 1.74,
+    "previousPrice": 1.72,
+    "priceChange24h": 0.020000000000000018,
+    "priceChangePercent24h": 1.1627906976744196,
+    "volume24h": 15200000000,
+    "marketCap": 208800000,
+    "totalSupply": 1000000,
+    "circulatingSupply": 120000000,
+    "popularity": 95,
+    "sentiment": "neutral",
+    "isActive": true,
+    "isFeatured": false,
+    "isVerified": false,
+    "totalTrades": 0,
+    "totalVolume": 0,
+    "uniqueTraders": 0,
+    "lastPriceUpdate": {
+      "$date": "2025-09-25T08:58:44.789Z"
+    },
+    "__v": 0,
+    "createdAt": {
+      "$date": "2025-09-22T14:10:47.534Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-25T08:58:44.789Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68d158e781b9fd9ae41f55cd"
+    },
+    "symbol": "ELON001",
+    "text": "When something is important enough, you do it even if the odds are not in your favor.",
+    "author": "Elon Musk",
+    "category": "motivation",
+    "tags": [
+      "determination",
+      "importance",
+      "perseverance"
+    ],
+    "currentPrice": 0.25,
+    "previousPrice": 0.25,
+    "priceChange24h": 0,
+    "priceChangePercent24h": 0,
+    "volume24h": 2345678,
+    "marketCap": 250000,
+    "totalSupply": 1000000,
+    "circulatingSupply": 1000000,
+    "popularity": 92,
+    "sentiment": "neutral",
+    "isActive": true,
+    "isFeatured": false,
+    "isVerified": false,
+    "totalTrades": 0,
+    "totalVolume": 0,
+    "uniqueTraders": 0,
+    "lastPriceUpdate": {
+      "$date": "2025-09-25T08:58:44.098Z"
+    },
+    "__v": 0,
+    "createdAt": {
+      "$date": "2025-09-22T14:10:47.534Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-25T08:58:44.098Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68d158e781b9fd9ae41f55cf"
+    },
+    "symbol": "GATES001",
+    "text": "Your most unhappy customers are your greatest source of learning.",
+    "author": "Bill Gates",
+    "category": "business",
+    "tags": [
+      "customers",
+      "learning",
+      "feedback"
+    ],
+    "currentPrice": 0.25,
+    "previousPrice": 0.25,
+    "priceChange24h": 0,
+    "priceChangePercent24h": 0,
+    "volume24h": 876543,
+    "marketCap": 250000,
+    "totalSupply": 1000000,
+    "circulatingSupply": 1000000,
+    "popularity": 82,
+    "sentiment": "neutral",
+    "isActive": true,
+    "isFeatured": false,
+    "isVerified": false,
+    "totalTrades": 0,
+    "totalVolume": 0,
+    "uniqueTraders": 0,
+    "lastPriceUpdate": {
+      "$date": "2025-09-25T08:58:44.157Z"
+    },
+    "__v": 0,
+    "createdAt": {
+      "$date": "2025-09-22T14:10:47.534Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-25T08:58:44.158Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68d158e781b9fd9ae41f55d0"
+    },
+    "symbol": "TRUMP001",
+    "text": "As long as you're going to be thinking anyway, think big.",
+    "author": "Donald Trump",
+    "category": "motivation",
+    "tags": [
+      "thinking",
+      "ambition",
+      "scale"
+    ],
+    "currentPrice": 0.25,
+    "previousPrice": 0.25,
+    "priceChange24h": 0,
+    "priceChangePercent24h": 0,
+    "volume24h": 1123456,
+    "marketCap": 250000,
+    "totalSupply": 1000000,
+    "circulatingSupply": 1000000,
+    "popularity": 75,
+    "sentiment": "neutral",
+    "isActive": true,
+    "isFeatured": false,
+    "isVerified": false,
+    "totalTrades": 0,
+    "totalVolume": 0,
+    "uniqueTraders": 0,
+    "lastPriceUpdate": {
+      "$date": "2025-09-25T08:58:43.231Z"
+    },
+    "__v": 0,
+    "createdAt": {
+      "$date": "2025-09-22T14:10:47.534Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-25T08:58:43.231Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68d158e781b9fd9ae41f55d1"
+    },
+    "symbol": "WARREN001",
+    "text": "Rule No. 1: Never lose money. Rule No. 2: Never forget rule No. 1.",
+    "author": "Warren Buffett",
+    "category": "business",
+    "tags": [
+      "investing",
+      "money",
+      "rules"
+    ],
+    "currentPrice": 7.92,
+    "previousPrice": 8.02,
+    "priceChange24h": -0.09999999999999964,
+    "priceChangePercent24h": -1.246882793017452,
+    "volume24h": 3456789,
+    "marketCap": 7920000,
+    "totalSupply": 1000000,
+    "circulatingSupply": 1000000,
+    "popularity": 98,
+    "sentiment": "neutral",
+    "isActive": true,
+    "isFeatured": false,
+    "isVerified": false,
+    "totalTrades": 0,
+    "totalVolume": 0,
+    "uniqueTraders": 0,
+    "lastPriceUpdate": {
+      "$date": "2025-09-25T08:58:43.313Z"
+    },
+    "__v": 0,
+    "createdAt": {
+      "$date": "2025-09-22T14:10:47.534Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-25T08:58:43.313Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68d158e781b9fd9ae41f55d2"
+    },
+    "symbol": "OPRAH001",
+    "text": "The biggest adventure you can take is to live the life of your dreams.",
+    "author": "Oprah Winfrey",
+    "category": "motivation",
+    "tags": [
+      "adventure",
+      "dreams",
+      "life"
+    ],
+    "currentPrice": 22.45,
+    "previousPrice": 22.32,
+    "priceChange24h": 0.129999999999999,
+    "priceChangePercent24h": 0.5824372759856586,
+    "volume24h": 1345678,
+    "marketCap": 22450000,
+    "totalSupply": 1000000,
+    "circulatingSupply": 1000000,
+    "popularity": 89,
+    "sentiment": "neutral",
+    "isActive": true,
+    "isFeatured": false,
+    "isVerified": false,
+    "totalTrades": 0,
+    "totalVolume": 0,
+    "uniqueTraders": 0,
+    "lastPriceUpdate": {
+      "$date": "2025-09-25T08:58:44.778Z"
+    },
+    "__v": 0,
+    "createdAt": {
+      "$date": "2025-09-22T14:10:47.534Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-25T08:58:44.779Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68d158e781b9fd9ae41f55d4"
+    },
+    "symbol": "TESLA001",
+    "text": "Failure is an option here. If things are not failing, you are not innovating enough.",
+    "author": "Elon Musk",
+    "category": "innovation",
+    "tags": [
+      "failure",
+      "innovation",
+      "risk"
+    ],
+    "currentPrice": 0.59,
+    "previousPrice": 0.58,
+    "priceChange24h": 0.010000000000000009,
+    "priceChangePercent24h": 1.7241379310344844,
+    "volume24h": 2234567,
+    "marketCap": 590000,
+    "totalSupply": 1000000,
+    "circulatingSupply": 1000000,
+    "popularity": 94,
+    "sentiment": "neutral",
+    "isActive": true,
+    "isFeatured": false,
+    "isVerified": false,
+    "totalTrades": 0,
+    "totalVolume": 0,
+    "uniqueTraders": 0,
+    "lastPriceUpdate": {
+      "$date": "2025-09-25T08:58:44.107Z"
+    },
+    "__v": 0,
+    "createdAt": {
+      "$date": "2025-09-22T14:10:47.534Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-25T08:58:44.108Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68d158e781b9fd9ae41f55d7"
+    },
+    "symbol": "BNB/USDT",
+    "text": "Binance Coin - Exchange Token",
+    "author": "Changpeng Zhao",
+    "category": "innovation",
+    "tags": [
+      "binance",
+      "exchange",
+      "utility"
+    ],
+    "currentPrice": 31.92,
+    "previousPrice": 31.45,
+    "priceChange24h": 0.4700000000000024,
+    "priceChangePercent24h": 1.4944356120826787,
+    "volume24h": 2100000000,
+    "marketCap": 4788000000,
+    "totalSupply": 1000000,
+    "circulatingSupply": 150000000,
+    "popularity": 85,
+    "sentiment": "neutral",
+    "isActive": true,
+    "isFeatured": false,
+    "isVerified": false,
+    "totalTrades": 0,
+    "totalVolume": 0,
+    "uniqueTraders": 0,
+    "lastPriceUpdate": {
+      "$date": "2025-09-25T08:58:44.507Z"
+    },
+    "__v": 0,
+    "createdAt": {
+      "$date": "2025-09-22T14:10:47.534Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-25T08:58:44.507Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68d158e781b9fd9ae41f55cc"
+    },
+    "symbol": "STEVE002",
+    "text": "Innovation distinguishes between a leader and a follower.",
+    "author": "Steve Jobs",
+    "category": "innovation",
+    "tags": [
+      "innovation",
+      "leadership",
+      "difference"
+    ],
+    "currentPrice": 3.5,
+    "previousPrice": 3.51,
+    "priceChange24h": -0.009999999999999787,
+    "priceChangePercent24h": -0.28490028490027886,
+    "volume24h": 987654,
+    "marketCap": 3500000,
+    "totalSupply": 1000000,
+    "circulatingSupply": 1000000,
+    "popularity": 88,
+    "sentiment": "neutral",
+    "isActive": true,
+    "isFeatured": false,
+    "isVerified": false,
+    "totalTrades": 0,
+    "totalVolume": 0,
+    "uniqueTraders": 0,
+    "lastPriceUpdate": {
+      "$date": "2025-09-25T08:58:44.653Z"
+    },
+    "__v": 0,
+    "createdAt": {
+      "$date": "2025-09-22T14:10:47.533Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-25T08:58:44.653Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68d158e781b9fd9ae41f55d3"
+    },
+    "symbol": "DISNEY001",
+    "text": "All our dreams can come true, if we have the courage to pursue them.",
+    "author": "Walt Disney",
+    "category": "motivation",
+    "tags": [
+      "dreams",
+      "courage",
+      "pursuit"
+    ],
+    "currentPrice": 57.82,
+    "previousPrice": 58.04,
+    "priceChange24h": -0.21999999999999886,
+    "priceChangePercent24h": -0.37904893177119037,
+    "volume24h": 1789012,
+    "marketCap": 57820000,
+    "totalSupply": 1000000,
+    "circulatingSupply": 1000000,
+    "popularity": 91,
+    "sentiment": "neutral",
+    "isActive": true,
+    "isFeatured": false,
+    "isVerified": false,
+    "totalTrades": 0,
+    "totalVolume": 0,
+    "uniqueTraders": 0,
+    "lastPriceUpdate": {
+      "$date": "2025-09-25T08:58:44.580Z"
+    },
+    "__v": 0,
+    "createdAt": {
+      "$date": "2025-09-22T14:10:47.534Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-25T08:58:44.580Z"
+    }
+  }
+]

@@ -1,0 +1,2813 @@
+[
+  {
+    "_id": {
+      "$oid": "68d158e781b9fd9ae41f55e3"
+    },
+    "userId": {
+      "$oid": "68d158e781b9fd9ae41f55c4"
+    },
+    "walletId": {
+      "$oid": "68d158e781b9fd9ae41f55db"
+    },
+    "type": "deposit",
+    "asset": "USD",
+    "amount": 100000,
+    "fee": 0,
+    "netAmount": 100000,
+    "status": "completed",
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "Initial demo wallet funding",
+    "initiatedAt": {
+      "$date": "2025-09-22T14:10:47.573Z"
+    },
+    "__v": 0,
+    "createdAt": {
+      "$date": "2025-09-22T14:10:47.574Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-22T14:10:47.574Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68d158e781b9fd9ae41f55e2"
+    },
+    "userId": {
+      "$oid": "68d158e781b9fd9ae41f55bf"
+    },
+    "walletId": {
+      "$oid": "68d158e781b9fd9ae41f55d9"
+    },
+    "type": "deposit",
+    "asset": "USD",
+    "amount": 100000,
+    "fee": 0,
+    "netAmount": 100000,
+    "status": "completed",
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "Initial demo wallet funding",
+    "initiatedAt": {
+      "$date": "2025-09-22T14:10:47.573Z"
+    },
+    "__v": 0,
+    "createdAt": {
+      "$date": "2025-09-22T14:10:47.574Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-22T14:10:47.574Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68d158e781b9fd9ae41f55e4"
+    },
+    "userId": {
+      "$oid": "68d158e781b9fd9ae41f55c9"
+    },
+    "walletId": {
+      "$oid": "68d158e781b9fd9ae41f55dd"
+    },
+    "type": "deposit",
+    "asset": "USD",
+    "amount": 100000,
+    "fee": 0,
+    "netAmount": 100000,
+    "status": "completed",
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "Initial demo wallet funding",
+    "initiatedAt": {
+      "$date": "2025-09-22T14:10:47.573Z"
+    },
+    "__v": 0,
+    "createdAt": {
+      "$date": "2025-09-22T14:10:47.574Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-22T14:10:47.574Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68d170c7bfb604ef49a64c93"
+    },
+    "userId": {
+      "$oid": "68d158e781b9fd9ae41f55c4"
+    },
+    "walletId": {
+      "$oid": "68d158e781b9fd9ae41f55db"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 75918.63,
+    "fee": 0,
+    "netAmount": 75918.63,
+    "status": "pending",
+    "orderId": {
+      "$oid": "68d170c7bfb604ef49a64c91"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "buy order for 1 shares",
+    "initiatedAt": {
+      "$date": "2025-09-22T15:52:39.747Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-22T15:52:39.747Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-22T15:52:39.747Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d170dabfb604ef49a64d73"
+    },
+    "userId": {
+      "$oid": "68d158e781b9fd9ae41f55c4"
+    },
+    "walletId": {
+      "$oid": "68d158e781b9fd9ae41f55db"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 4507,
+    "fee": 0,
+    "netAmount": 4507,
+    "status": "pending",
+    "orderId": {
+      "$oid": "68d170dabfb604ef49a64d71"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "buy order for 2 shares",
+    "initiatedAt": {
+      "$date": "2025-09-22T15:52:58.510Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-22T15:52:58.511Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-22T15:52:58.511Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d170fcbfb604ef49a64f1f"
+    },
+    "userId": {
+      "$oid": "68d158e781b9fd9ae41f55c4"
+    },
+    "walletId": {
+      "$oid": "68d158e781b9fd9ae41f55db"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 51830.5,
+    "fee": 0,
+    "netAmount": 51830.5,
+    "status": "pending",
+    "orderId": {
+      "$oid": "68d170fcbfb604ef49a64f1d"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "sell order for 23 shares",
+    "initiatedAt": {
+      "$date": "2025-09-22T15:53:32.855Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-22T15:53:32.855Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-22T15:53:32.855Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d1710bbfb604ef49a64fcb"
+    },
+    "userId": {
+      "$oid": "68d158e781b9fd9ae41f55c4"
+    },
+    "walletId": {
+      "$oid": "68d158e781b9fd9ae41f55db"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 24788.5,
+    "fee": 0,
+    "netAmount": 24788.5,
+    "status": "pending",
+    "orderId": {
+      "$oid": "68d1710bbfb604ef49a64fc9"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "sell order for 11 shares",
+    "initiatedAt": {
+      "$date": "2025-09-22T15:53:47.334Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-22T15:53:47.334Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-22T15:53:47.334Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d17119bfb604ef49a65073"
+    },
+    "userId": {
+      "$oid": "68d158e781b9fd9ae41f55c4"
+    },
+    "walletId": {
+      "$oid": "68d158e781b9fd9ae41f55db"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 24788.5,
+    "fee": 0,
+    "netAmount": 24788.5,
+    "status": "pending",
+    "orderId": {
+      "$oid": "68d17119bfb604ef49a65071"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "sell order for 11 shares",
+    "initiatedAt": {
+      "$date": "2025-09-22T15:54:01.322Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-22T15:54:01.322Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-22T15:54:01.322Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d1716cbfb604ef49a65441"
+    },
+    "userId": {
+      "$oid": "68d158e781b9fd9ae41f55c4"
+    },
+    "walletId": {
+      "$oid": "68d158e781b9fd9ae41f55db"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 2253.5,
+    "fee": 0,
+    "netAmount": 2253.5,
+    "status": "pending",
+    "orderId": {
+      "$oid": "68d1716cbfb604ef49a6543f"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "buy order for 1 shares",
+    "initiatedAt": {
+      "$date": "2025-09-22T15:55:24.779Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-22T15:55:24.779Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-22T15:55:24.779Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d17174bfb604ef49a6549d"
+    },
+    "userId": {
+      "$oid": "68d158e781b9fd9ae41f55c4"
+    },
+    "walletId": {
+      "$oid": "68d158e781b9fd9ae41f55db"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 2253.5,
+    "fee": 0,
+    "netAmount": 2253.5,
+    "status": "pending",
+    "orderId": {
+      "$oid": "68d17174bfb604ef49a6549b"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "sell order for 1 shares",
+    "initiatedAt": {
+      "$date": "2025-09-22T15:55:32.380Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-22T15:55:32.380Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-22T15:55:32.380Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d1765ba69ba9322945e935"
+    },
+    "userId": {
+      "$oid": "68d158e781b9fd9ae41f55c4"
+    },
+    "walletId": {
+      "$oid": "68d158e781b9fd9ae41f55db"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 93534489.09,
+    "fee": 0,
+    "netAmount": 93534489.09,
+    "status": "pending",
+    "orderId": {
+      "$oid": "68d1765ba69ba9322945e933"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "sell order for 2253 shares",
+    "initiatedAt": {
+      "$date": "2025-09-22T16:16:27.659Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-22T16:16:27.659Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-22T16:16:27.659Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d17774a69ba9322945f841"
+    },
+    "userId": {
+      "$oid": "68d158e781b9fd9ae41f55c4"
+    },
+    "walletId": {
+      "$oid": "68d158e781b9fd9ae41f55db"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 559074.12,
+    "fee": 0,
+    "netAmount": 559074.12,
+    "status": "pending",
+    "orderId": {
+      "$oid": "68d17773a69ba9322945f83f"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "sell order for 12 shares",
+    "initiatedAt": {
+      "$date": "2025-09-22T16:21:08.009Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-22T16:21:08.009Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-22T16:21:08.009Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d177bba69ba9322945fc13"
+    },
+    "userId": {
+      "$oid": "68d158e781b9fd9ae41f55c4"
+    },
+    "walletId": {
+      "$oid": "68d158e781b9fd9ae41f55db"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 594892.2,
+    "fee": 0,
+    "netAmount": 594892.2,
+    "status": "pending",
+    "orderId": {
+      "$oid": "68d177bba69ba9322945fc11"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "sell order for 12 shares",
+    "initiatedAt": {
+      "$date": "2025-09-22T16:22:19.460Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-22T16:22:19.460Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-22T16:22:19.460Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d23b170e1546e5b67babca"
+    },
+    "userId": {
+      "$oid": "68d237d70e1546e5b67b8fa6"
+    },
+    "walletId": {
+      "$oid": "68d237d80e1546e5b67b8fb2"
+    },
+    "type": "deposit",
+    "asset": "USD",
+    "amount": 1,
+    "fee": 0,
+    "netAmount": 1,
+    "status": "completed",
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "Demo wallet USD deposit",
+    "initiatedAt": {
+      "$date": "2025-09-23T06:15:51.192Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T06:15:51.193Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T06:15:51.193Z"
+    },
+    "completedAt": {
+      "$date": "2025-09-23T06:15:51.194Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d23b1d0e1546e5b67bac07"
+    },
+    "userId": {
+      "$oid": "68d237d70e1546e5b67b8fa6"
+    },
+    "walletId": {
+      "$oid": "68d237d80e1546e5b67b8fb2"
+    },
+    "type": "deposit",
+    "asset": "USD",
+    "amount": 11111111,
+    "fee": 0,
+    "netAmount": 11111111,
+    "status": "completed",
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "Demo wallet USD deposit",
+    "initiatedAt": {
+      "$date": "2025-09-23T06:15:57.837Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T06:15:57.838Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T06:15:57.838Z"
+    },
+    "completedAt": {
+      "$date": "2025-09-23T06:15:57.838Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d2414f7cd37acde20ac37d"
+    },
+    "userId": {
+      "$oid": "68d237d70e1546e5b67b8fa6"
+    },
+    "walletId": {
+      "$oid": "68d237d80e1546e5b67b8fb2"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 699282.21,
+    "fee": 0,
+    "netAmount": 699282.21,
+    "status": "pending",
+    "orderId": {
+      "$oid": "68d2414f7cd37acde20ac379"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "buy order for 11 shares",
+    "initiatedAt": {
+      "$date": "2025-09-23T06:42:23.316Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T06:42:23.318Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T06:42:23.318Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d241597cd37acde20ac3e2"
+    },
+    "userId": {
+      "$oid": "68d237d70e1546e5b67b8fa6"
+    },
+    "walletId": {
+      "$oid": "68d237d80e1546e5b67b8fb2"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 7055258.79,
+    "fee": 0,
+    "netAmount": 7055258.79,
+    "status": "pending",
+    "orderId": {
+      "$oid": "68d241587cd37acde20ac3de"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "sell order for 111 shares",
+    "initiatedAt": {
+      "$date": "2025-09-23T06:42:33.122Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T06:42:33.123Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T06:42:33.123Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d241637cd37acde20ac44f"
+    },
+    "userId": {
+      "$oid": "68d237d70e1546e5b67b8fa6"
+    },
+    "walletId": {
+      "$oid": "68d237d80e1546e5b67b8fb2"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 6920667.96,
+    "fee": 0,
+    "netAmount": 6920667.96,
+    "status": "pending",
+    "orderId": {
+      "$oid": "68d241637cd37acde20ac44c"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "buy order for 111 shares",
+    "initiatedAt": {
+      "$date": "2025-09-23T06:42:43.852Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T06:42:43.853Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T06:42:43.853Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d2416f7cd37acde20ac4c8"
+    },
+    "userId": {
+      "$oid": "68d237d70e1546e5b67b8fa6"
+    },
+    "walletId": {
+      "$oid": "68d237d80e1546e5b67b8fb2"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 68175370.67,
+    "fee": 0,
+    "netAmount": 68175370.67,
+    "status": "pending",
+    "orderId": {
+      "$oid": "68d2416f7cd37acde20ac4bd"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "sell order for 1111 shares",
+    "initiatedAt": {
+      "$date": "2025-09-23T06:42:55.894Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T06:42:55.895Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T06:42:55.895Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d241797cd37acde20ac52c"
+    },
+    "userId": {
+      "$oid": "68d237d70e1546e5b67b8fa6"
+    },
+    "walletId": {
+      "$oid": "68d237d80e1546e5b67b8fb2"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 679413.6799999999,
+    "fee": 0,
+    "netAmount": 679413.6799999999,
+    "status": "pending",
+    "orderId": {
+      "$oid": "68d241797cd37acde20ac528"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "buy order for 11 shares",
+    "initiatedAt": {
+      "$date": "2025-09-23T06:43:05.201Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T06:43:05.202Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T06:43:05.202Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d2419e7cd37acde20ac69f"
+    },
+    "userId": {
+      "$oid": "68d237d70e1546e5b67b8fa6"
+    },
+    "walletId": {
+      "$oid": "68d237d80e1546e5b67b8fb2"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 682960.3,
+    "fee": 0,
+    "netAmount": 682960.3,
+    "status": "pending",
+    "orderId": {
+      "$oid": "68d2419e7cd37acde20ac69c"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "buy order for 11 shares",
+    "initiatedAt": {
+      "$date": "2025-09-23T06:43:42.958Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T06:43:42.958Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T06:43:42.958Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d241a47cd37acde20ac6de"
+    },
+    "userId": {
+      "$oid": "68d237d70e1546e5b67b8fa6"
+    },
+    "walletId": {
+      "$oid": "68d237d80e1546e5b67b8fb2"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 734826.96,
+    "fee": 0,
+    "netAmount": 734826.96,
+    "status": "pending",
+    "orderId": {
+      "$oid": "68d241a47cd37acde20ac6db"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "buy order for 12 shares",
+    "initiatedAt": {
+      "$date": "2025-09-23T06:43:48.537Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T06:43:48.538Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T06:43:48.538Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d241fd7cd37acde20aca45"
+    },
+    "userId": {
+      "$oid": "68d237d70e1546e5b67b8fa6"
+    },
+    "walletId": {
+      "$oid": "68d237d80e1546e5b67b8fb2"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 621.58,
+    "fee": 0,
+    "netAmount": 621.58,
+    "status": "pending",
+    "orderId": {
+      "$oid": "68d241fc7cd37acde20aca43"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "sell order for 1 shares",
+    "initiatedAt": {
+      "$date": "2025-09-23T06:45:17.030Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T06:45:17.031Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T06:45:17.031Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d2513537d13eaaf2ae6606"
+    },
+    "userId": {
+      "$oid": "68d237d70e1546e5b67b8fa6"
+    },
+    "walletId": {
+      "$oid": "68d237d80e1546e5b67b8fb2"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 658867.6799999999,
+    "fee": 0,
+    "netAmount": 658867.6799999999,
+    "status": "pending",
+    "orderId": {
+      "$oid": "68d2513537d13eaaf2ae6604"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "buy order for 12 shares",
+    "initiatedAt": {
+      "$date": "2025-09-23T07:50:13.965Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T07:50:13.967Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T07:50:13.967Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d2514a37d13eaaf2ae66e0"
+    },
+    "userId": {
+      "$oid": "68d237d70e1546e5b67b8fa6"
+    },
+    "walletId": {
+      "$oid": "68d237d80e1546e5b67b8fb2"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 6401780.88,
+    "fee": 0,
+    "netAmount": 6401780.88,
+    "status": "pending",
+    "orderId": {
+      "$oid": "68d2514937d13eaaf2ae66dc"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "buy order for 121 shares",
+    "initiatedAt": {
+      "$date": "2025-09-23T07:50:34.057Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T07:50:34.058Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T07:50:34.058Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d2515f37d13eaaf2ae67cf"
+    },
+    "userId": {
+      "$oid": "68d237d70e1546e5b67b8fa6"
+    },
+    "walletId": {
+      "$oid": "68d237d80e1546e5b67b8fb2"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 53605,
+    "fee": 0,
+    "netAmount": 53605,
+    "status": "pending",
+    "orderId": {
+      "$oid": "68d2515f37d13eaaf2ae67cd"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "buy order for 1 shares",
+    "initiatedAt": {
+      "$date": "2025-09-23T07:50:55.646Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T07:50:55.646Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T07:50:55.646Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d2516737d13eaaf2ae6833"
+    },
+    "userId": {
+      "$oid": "68d237d70e1546e5b67b8fa6"
+    },
+    "walletId": {
+      "$oid": "68d237d80e1546e5b67b8fb2"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 631536,
+    "fee": 0,
+    "netAmount": 631536,
+    "status": "pending",
+    "orderId": {
+      "$oid": "68d2516737d13eaaf2ae682f"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "buy order for 12 shares",
+    "initiatedAt": {
+      "$date": "2025-09-23T07:51:03.723Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T07:51:03.724Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T07:51:03.724Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d254e4fa11bd0e055fe271"
+    },
+    "userId": {
+      "$oid": "68d237d70e1546e5b67b8fa6"
+    },
+    "walletId": {
+      "$oid": "68d237d80e1546e5b67b8fb2"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 61058.94,
+    "fee": 0,
+    "netAmount": 61058.94,
+    "status": "pending",
+    "orderId": {
+      "$oid": "68d254e4fa11bd0e055fe26d"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "buy order for 1 shares",
+    "initiatedAt": {
+      "$date": "2025-09-23T08:05:56.616Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T08:05:56.616Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T08:05:56.616Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d254f3fa11bd0e055fe301"
+    },
+    "userId": {
+      "$oid": "68d237d70e1546e5b67b8fa6"
+    },
+    "walletId": {
+      "$oid": "68d237d80e1546e5b67b8fb2"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 59152,
+    "fee": 0,
+    "netAmount": 59152,
+    "status": "pending",
+    "orderId": {
+      "$oid": "68d254f3fa11bd0e055fe2fd"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "buy order for 1 shares",
+    "initiatedAt": {
+      "$date": "2025-09-23T08:06:11.678Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T08:06:11.678Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T08:06:11.678Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d25501fa11bd0e055fe394"
+    },
+    "userId": {
+      "$oid": "68d237d70e1546e5b67b8fa6"
+    },
+    "walletId": {
+      "$oid": "68d237d80e1546e5b67b8fb2"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 60201.16,
+    "fee": 0,
+    "netAmount": 60201.16,
+    "status": "pending",
+    "orderId": {
+      "$oid": "68d25501fa11bd0e055fe392"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "buy order for 1 shares",
+    "initiatedAt": {
+      "$date": "2025-09-23T08:06:25.990Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T08:06:25.991Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T08:06:25.991Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d257e67000421968e77f11"
+    },
+    "userId": {
+      "$oid": "68d237d70e1546e5b67b8fa6"
+    },
+    "walletId": {
+      "$oid": "68d237d80e1546e5b67b8fb2"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 61456.11,
+    "fee": 0,
+    "netAmount": 61456.11,
+    "status": "pending",
+    "orderId": {
+      "$oid": "68d257e67000421968e77f0f"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "buy order for 1 shares",
+    "initiatedAt": {
+      "$date": "2025-09-23T08:18:46.759Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T08:18:46.760Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T08:18:46.760Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d2580a7000421968e78083"
+    },
+    "userId": {
+      "$oid": "68d237d70e1546e5b67b8fa6"
+    },
+    "walletId": {
+      "$oid": "68d237d80e1546e5b67b8fb2"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 61773.06,
+    "fee": 0,
+    "netAmount": 61773.06,
+    "status": "pending",
+    "orderId": {
+      "$oid": "68d2580a7000421968e78080"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "buy order for 1 shares",
+    "initiatedAt": {
+      "$date": "2025-09-23T08:19:22.803Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T08:19:22.804Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T08:19:22.804Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d258147000421968e780e6"
+    },
+    "userId": {
+      "$oid": "68d237d70e1546e5b67b8fa6"
+    },
+    "walletId": {
+      "$oid": "68d237d80e1546e5b67b8fb2"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 60685.85,
+    "fee": 0,
+    "netAmount": 60685.85,
+    "status": "pending",
+    "orderId": {
+      "$oid": "68d258147000421968e780e3"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "sell order for 1 shares",
+    "initiatedAt": {
+      "$date": "2025-09-23T08:19:32.871Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T08:19:32.872Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T08:19:32.872Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d2582b7000421968e781d6"
+    },
+    "userId": {
+      "$oid": "68d237d70e1546e5b67b8fa6"
+    },
+    "walletId": {
+      "$oid": "68d237d80e1546e5b67b8fb2"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 63863.67,
+    "fee": 0,
+    "netAmount": 63863.67,
+    "status": "pending",
+    "orderId": {
+      "$oid": "68d2582b7000421968e781d0"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "buy order for 1 shares",
+    "initiatedAt": {
+      "$date": "2025-09-23T08:19:55.730Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T08:19:55.731Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T08:19:55.731Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d25b97092dea39e3503551"
+    },
+    "userId": {
+      "$oid": "68d237d70e1546e5b67b8fa6"
+    },
+    "walletId": {
+      "$oid": "68d237d80e1546e5b67b8fb2"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 79589.73,
+    "fee": 0,
+    "netAmount": 79589.73,
+    "status": "pending",
+    "orderId": {
+      "$oid": "68d25b96092dea39e350354d"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "buy order for 1 shares",
+    "initiatedAt": {
+      "$date": "2025-09-23T08:34:31.134Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T08:34:31.135Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T08:34:31.135Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d25b9f092dea39e35035b9"
+    },
+    "userId": {
+      "$oid": "68d237d70e1546e5b67b8fa6"
+    },
+    "walletId": {
+      "$oid": "68d237d80e1546e5b67b8fb2"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 80567.29,
+    "fee": 0,
+    "netAmount": 80567.29,
+    "status": "pending",
+    "orderId": {
+      "$oid": "68d25b9e092dea39e35035b4"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "buy order for 1 shares",
+    "initiatedAt": {
+      "$date": "2025-09-23T08:34:39.115Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T08:34:39.115Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T08:34:39.115Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d25ba4092dea39e3503603"
+    },
+    "userId": {
+      "$oid": "68d237d70e1546e5b67b8fa6"
+    },
+    "walletId": {
+      "$oid": "68d237d80e1546e5b67b8fb2"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 80915.51,
+    "fee": 0,
+    "netAmount": 80915.51,
+    "status": "pending",
+    "orderId": {
+      "$oid": "68d25ba4092dea39e3503600"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "buy order for 1 shares",
+    "initiatedAt": {
+      "$date": "2025-09-23T08:34:44.563Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T08:34:44.563Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T08:34:44.563Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d25c9e7bfc78c2f9f29a9a"
+    },
+    "userId": {
+      "$oid": "68d237d70e1546e5b67b8fa6"
+    },
+    "walletId": {
+      "$oid": "68d237d80e1546e5b67b8fb2"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 85516.9,
+    "fee": 0,
+    "netAmount": 85516.9,
+    "status": "pending",
+    "orderId": {
+      "$oid": "68d25c9e7bfc78c2f9f29a97"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "buy order for 1 shares",
+    "initiatedAt": {
+      "$date": "2025-09-23T08:38:54.949Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T08:38:54.951Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T08:38:54.951Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d26e6c82f617e4d8de8142"
+    },
+    "userId": {
+      "$oid": "68d26dda82f617e4d8de7aa6"
+    },
+    "walletId": {
+      "$oid": "68d26ddc82f617e4d8de7ab8"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 490.44656000000003,
+    "fee": 0,
+    "netAmount": 490.44656000000003,
+    "status": "pending",
+    "orderId": {
+      "$oid": "68d26e6b82f617e4d8de813b"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "buy order for 0.008 shares",
+    "initiatedAt": {
+      "$date": "2025-09-23T09:54:52.044Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T09:54:52.044Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T09:54:52.044Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d26e7d82f617e4d8de820d"
+    },
+    "userId": {
+      "$oid": "68d26dda82f617e4d8de7aa6"
+    },
+    "walletId": {
+      "$oid": "68d26ddc82f617e4d8de7ab8"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 56371.77,
+    "fee": 0,
+    "netAmount": 56371.77,
+    "status": "pending",
+    "orderId": {
+      "$oid": "68d26e7d82f617e4d8de820b"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "buy order for 1 shares",
+    "initiatedAt": {
+      "$date": "2025-09-23T09:55:09.500Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T09:55:09.501Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T09:55:09.501Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d26eb282f617e4d8de847c"
+    },
+    "userId": {
+      "$oid": "68d26dda82f617e4d8de7aa6"
+    },
+    "walletId": {
+      "$oid": "68d26ddc82f617e4d8de7ab8"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 563.4426000000001,
+    "fee": 0,
+    "netAmount": 563.4426000000001,
+    "status": "pending",
+    "orderId": {
+      "$oid": "68d26eb282f617e4d8de8478"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "buy order for 0.01 shares",
+    "initiatedAt": {
+      "$date": "2025-09-23T09:56:02.826Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T09:56:02.827Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T09:56:02.827Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d26ec582f617e4d8de8551"
+    },
+    "userId": {
+      "$oid": "68d26dda82f617e4d8de7aa6"
+    },
+    "walletId": {
+      "$oid": "68d26ddc82f617e4d8de7ab8"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 602.413,
+    "fee": 0,
+    "netAmount": 602.413,
+    "status": "pending",
+    "orderId": {
+      "$oid": "68d26ec582f617e4d8de854e"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "buy order for 0.01 shares",
+    "initiatedAt": {
+      "$date": "2025-09-23T09:56:21.219Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T09:56:21.220Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T09:56:21.220Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d277f0bb71b3d01d231b5f"
+    },
+    "userId": {
+      "$oid": "68d237d70e1546e5b67b8fa6"
+    },
+    "walletId": {
+      "$oid": "68d237d80e1546e5b67b8fb2"
+    },
+    "type": "deposit",
+    "asset": "USD",
+    "amount": 2,
+    "fee": 0,
+    "netAmount": 2,
+    "status": "completed",
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "Demo wallet USD deposit",
+    "initiatedAt": {
+      "$date": "2025-09-23T10:35:28.876Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T10:35:28.876Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T10:35:28.876Z"
+    },
+    "completedAt": {
+      "$date": "2025-09-23T10:35:28.877Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d277f5bb71b3d01d231b8c"
+    },
+    "userId": {
+      "$oid": "68d237d70e1546e5b67b8fa6"
+    },
+    "walletId": {
+      "$oid": "68d237d80e1546e5b67b8fb2"
+    },
+    "type": "deposit",
+    "asset": "USD",
+    "amount": 2222222222,
+    "fee": 0,
+    "netAmount": 2222222222,
+    "status": "completed",
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "Demo wallet USD deposit",
+    "initiatedAt": {
+      "$date": "2025-09-23T10:35:33.103Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T10:35:33.103Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T10:35:33.103Z"
+    },
+    "completedAt": {
+      "$date": "2025-09-23T10:35:33.103Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d3f6acd34d6c1229c4a214"
+    },
+    "userId": {
+      "$oid": "68d3e7d9d34d6c1229c4201f"
+    },
+    "walletId": {
+      "$oid": "68d3e7dad34d6c1229c4202b"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 9632.41982,
+    "fee": 57.449819999999995,
+    "netAmount": 9574.97,
+    "status": "completed",
+    "orderId": {
+      "$oid": "68d3f6acd34d6c1229c4a205"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "buy order for 1 shares (futures) - Fee: $57.45",
+    "balanceBefore": 10000,
+    "balanceAfter": 367.58018000000084,
+    "initiatedAt": {
+      "$date": "2025-09-24T13:48:28.890Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-24T13:48:28.890Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-24T13:48:28.890Z"
+    },
+    "completedAt": {
+      "$date": "2025-09-24T13:48:28.890Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d3f9a420d8646ee46ccc25"
+    },
+    "userId": {
+      "$oid": "68d3e7d9d34d6c1229c4201f"
+    },
+    "walletId": {
+      "$oid": "68d3e7dad34d6c1229c4202b"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 1.006,
+    "fee": 0.006,
+    "netAmount": 1,
+    "status": "completed",
+    "orderId": {
+      "$oid": "68d3f9a420d8646ee46ccc16"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "buy order for 1 shares (futures) - Fee: $0.01",
+    "balanceBefore": 367.58018000000084,
+    "balanceAfter": 366.57418000000087,
+    "initiatedAt": {
+      "$date": "2025-09-24T14:01:08.909Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-24T14:01:08.910Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-24T14:01:08.910Z"
+    },
+    "completedAt": {
+      "$date": "2025-09-24T14:01:08.910Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d3f9b120d8646ee46cccc2"
+    },
+    "userId": {
+      "$oid": "68d3e7d9d34d6c1229c4201f"
+    },
+    "walletId": {
+      "$oid": "68d3e7dad34d6c1229c4202b"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 1.006,
+    "fee": 0.006,
+    "netAmount": 1,
+    "status": "completed",
+    "orderId": {
+      "$oid": "68d3f9b020d8646ee46cccb4"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "buy order for 1 shares (spot) - Fee: $0.01",
+    "balanceBefore": 366.57418000000087,
+    "balanceAfter": 365.5681800000009,
+    "initiatedAt": {
+      "$date": "2025-09-24T14:01:21.880Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-24T14:01:21.881Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-24T14:01:21.881Z"
+    },
+    "completedAt": {
+      "$date": "2025-09-24T14:01:21.881Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d3f9c720d8646ee46ccdc0"
+    },
+    "userId": {
+      "$oid": "68d3e7d9d34d6c1229c4201f"
+    },
+    "walletId": {
+      "$oid": "68d3e7dad34d6c1229c4202b"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 1.006,
+    "fee": 0.006,
+    "netAmount": 1,
+    "status": "completed",
+    "orderId": {
+      "$oid": "68d3f9c720d8646ee46ccdbc"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "sell order for 1 shares (futures) - Fee: $0.01",
+    "balanceBefore": 366.57418000000087,
+    "balanceAfter": 365.5681800000009,
+    "initiatedAt": {
+      "$date": "2025-09-24T14:01:43.772Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-24T14:01:43.772Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-24T14:01:43.772Z"
+    },
+    "completedAt": {
+      "$date": "2025-09-24T14:01:43.772Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d3f9d620d8646ee46cce6e"
+    },
+    "userId": {
+      "$oid": "68d3e7d9d34d6c1229c4201f"
+    },
+    "walletId": {
+      "$oid": "68d3e7dad34d6c1229c4202b"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 1.006,
+    "fee": 0.006,
+    "netAmount": 1,
+    "status": "completed",
+    "orderId": {
+      "$oid": "68d3f9d620d8646ee46cce68"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "sell order for 1 shares (spot) - Fee: $0.01",
+    "balanceBefore": 366.57418000000087,
+    "balanceAfter": 365.5681800000009,
+    "initiatedAt": {
+      "$date": "2025-09-24T14:01:58.515Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-24T14:01:58.516Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-24T14:01:58.516Z"
+    },
+    "completedAt": {
+      "$date": "2025-09-24T14:01:58.516Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d3ff0720d8646ee46d0674"
+    },
+    "userId": {
+      "$oid": "68d3e7d9d34d6c1229c4201f"
+    },
+    "walletId": {
+      "$oid": "68d3e7dad34d6c1229c4202b"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 1.006,
+    "fee": 0.006,
+    "netAmount": 1,
+    "status": "completed",
+    "orderId": {
+      "$oid": "68d3ff0620d8646ee46d0660"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "buy order for 1 shares (futures) - Fee: $0.01",
+    "balanceBefore": 10000,
+    "balanceAfter": 9998.994,
+    "initiatedAt": {
+      "$date": "2025-09-24T14:24:07.367Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-24T14:24:07.368Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-24T14:24:07.368Z"
+    },
+    "completedAt": {
+      "$date": "2025-09-24T14:24:07.368Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d4006720d8646ee46d152f"
+    },
+    "userId": {
+      "$oid": "68d3e7d9d34d6c1229c4201f"
+    },
+    "walletId": {
+      "$oid": "68d3e7dad34d6c1229c4202b"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 1.006,
+    "fee": 0.006,
+    "netAmount": 1,
+    "status": "completed",
+    "orderId": {
+      "$oid": "68d4006620d8646ee46d1525"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "buy order for 1 shares (spot) - Fee: $0.01",
+    "balanceBefore": 9998.994,
+    "balanceAfter": 9997.988000000001,
+    "initiatedAt": {
+      "$date": "2025-09-24T14:29:59.624Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-24T14:29:59.624Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-24T14:29:59.624Z"
+    },
+    "completedAt": {
+      "$date": "2025-09-24T14:29:59.624Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d401fe20d8646ee46d270b"
+    },
+    "userId": {
+      "$oid": "68d3e7d9d34d6c1229c4201f"
+    },
+    "walletId": {
+      "$oid": "68d3e7dad34d6c1229c4202b"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 1.006,
+    "fee": 0.006,
+    "netAmount": 1,
+    "status": "completed",
+    "orderId": {
+      "$oid": "68d401fd20d8646ee46d26fd"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "buy order for 1 shares (spot) - Fee: $0.01",
+    "balanceBefore": 9997.988000000001,
+    "balanceAfter": 9996.982000000002,
+    "initiatedAt": {
+      "$date": "2025-09-24T14:36:46.678Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-24T14:36:46.678Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-24T14:36:46.678Z"
+    },
+    "completedAt": {
+      "$date": "2025-09-24T14:36:46.678Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d4020a20d8646ee46d27a4"
+    },
+    "userId": {
+      "$oid": "68d3e7d9d34d6c1229c4201f"
+    },
+    "walletId": {
+      "$oid": "68d3e7dad34d6c1229c4202b"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 1.006,
+    "fee": 0.006,
+    "netAmount": 1,
+    "status": "completed",
+    "orderId": {
+      "$oid": "68d4020920d8646ee46d279b"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "buy order for 1 shares (futures) - Fee: $0.01",
+    "balanceBefore": 9996.982000000002,
+    "balanceAfter": 9995.976000000002,
+    "initiatedAt": {
+      "$date": "2025-09-24T14:36:58.629Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-24T14:36:58.630Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-24T14:36:58.630Z"
+    },
+    "completedAt": {
+      "$date": "2025-09-24T14:36:58.630Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d407ec20d8646ee46d65e7"
+    },
+    "userId": {
+      "$oid": "68d3e7d9d34d6c1229c4201f"
+    },
+    "walletId": {
+      "$oid": "68d3e7dad34d6c1229c4202b"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 111.666,
+    "fee": 0.666,
+    "netAmount": 111,
+    "status": "completed",
+    "orderId": {
+      "$oid": "68d407eb20d8646ee46d65e5"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "sell order for 111 shares (futures) - Fee: $0.67",
+    "balanceBefore": 10107.642000000002,
+    "balanceAfter": 9995.976000000002,
+    "initiatedAt": {
+      "$date": "2025-09-24T15:02:04.134Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-24T15:02:04.135Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-24T15:02:04.135Z"
+    },
+    "completedAt": {
+      "$date": "2025-09-24T15:02:04.135Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d4080720d8646ee46d6713"
+    },
+    "userId": {
+      "$oid": "68d3e7d9d34d6c1229c4201f"
+    },
+    "walletId": {
+      "$oid": "68d3e7dad34d6c1229c4202b"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 25.15,
+    "fee": 0.15,
+    "netAmount": 25,
+    "status": "completed",
+    "orderId": {
+      "$oid": "68d4080720d8646ee46d670f"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "sell order for 25 shares (futures) - Fee: $0.15",
+    "balanceBefore": 10021.126000000002,
+    "balanceAfter": 9995.976000000002,
+    "initiatedAt": {
+      "$date": "2025-09-24T15:02:31.291Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-24T15:02:31.292Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-24T15:02:31.292Z"
+    },
+    "completedAt": {
+      "$date": "2025-09-24T15:02:31.292Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d4081320d8646ee46d67a3"
+    },
+    "userId": {
+      "$oid": "68d3e7d9d34d6c1229c4201f"
+    },
+    "walletId": {
+      "$oid": "68d3e7dad34d6c1229c4202b"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 30.18,
+    "fee": 0.18,
+    "netAmount": 30,
+    "status": "completed",
+    "orderId": {
+      "$oid": "68d4081220d8646ee46d6792"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "buy order for 30 shares (futures) - Fee: $0.18",
+    "balanceBefore": 9995.976000000002,
+    "balanceAfter": 9965.796000000002,
+    "initiatedAt": {
+      "$date": "2025-09-24T15:02:43.159Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-24T15:02:43.159Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-24T15:02:43.159Z"
+    },
+    "completedAt": {
+      "$date": "2025-09-24T15:02:43.159Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d4082120d8646ee46d6856"
+    },
+    "userId": {
+      "$oid": "68d3e7d9d34d6c1229c4201f"
+    },
+    "walletId": {
+      "$oid": "68d3e7dad34d6c1229c4202b"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 123.738,
+    "fee": 0.738,
+    "netAmount": 123,
+    "status": "completed",
+    "orderId": {
+      "$oid": "68d4082120d8646ee46d684b"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "buy order for 123 shares (spot) - Fee: $0.74",
+    "balanceBefore": 9965.796000000002,
+    "balanceAfter": 9842.058000000003,
+    "initiatedAt": {
+      "$date": "2025-09-24T15:02:57.930Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-24T15:02:57.930Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-24T15:02:57.930Z"
+    },
+    "completedAt": {
+      "$date": "2025-09-24T15:02:57.930Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d4082b20d8646ee46d68c7"
+    },
+    "userId": {
+      "$oid": "68d3e7d9d34d6c1229c4201f"
+    },
+    "walletId": {
+      "$oid": "68d3e7dad34d6c1229c4202b"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 125.75,
+    "fee": 0.75,
+    "netAmount": 125,
+    "status": "completed",
+    "orderId": {
+      "$oid": "68d4082a20d8646ee46d68c4"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "sell order for 125 shares (spot) - Fee: $0.75",
+    "balanceBefore": 9967.808000000003,
+    "balanceAfter": 9842.058000000003,
+    "initiatedAt": {
+      "$date": "2025-09-24T15:03:07.004Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-24T15:03:07.005Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-24T15:03:07.005Z"
+    },
+    "completedAt": {
+      "$date": "2025-09-24T15:03:07.005Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d411d320d8646ee46dcf96"
+    },
+    "userId": {
+      "$oid": "68d3e7d9d34d6c1229c4201f"
+    },
+    "walletId": {
+      "$oid": "68d3e7dad34d6c1229c4202c"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 0.010081035761288555,
+    "fee": 0.000060125461796949636,
+    "netAmount": 0.010020910299491606,
+    "status": "completed",
+    "orderId": {
+      "$oid": "68d411d320d8646ee46dcf90"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "sell order for 0.010020910299491606 shares (futures) - Fee: $0.00",
+    "balanceBefore": 0.010081035761288555,
+    "balanceAfter": 0,
+    "initiatedAt": {
+      "$date": "2025-09-24T15:44:19.988Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-24T15:44:19.988Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-24T15:44:19.988Z"
+    },
+    "completedAt": {
+      "$date": "2025-09-24T15:44:19.988Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d413f420d8646ee46de633"
+    },
+    "userId": {
+      "$oid": "68d3e7d9d34d6c1229c4201f"
+    },
+    "walletId": {
+      "$oid": "68d3e7dad34d6c1229c4202c"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 0.010081035761288555,
+    "fee": 0.000060125461796949636,
+    "netAmount": 0.010020910299491606,
+    "status": "completed",
+    "orderId": {
+      "$oid": "68d413f420d8646ee46de630"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "sell order for 0.010020910299491606 shares (futures) - Fee: $0.00",
+    "balanceBefore": 0.010081035761288555,
+    "balanceAfter": 0,
+    "initiatedAt": {
+      "$date": "2025-09-24T15:53:24.616Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-24T15:53:24.616Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-24T15:53:24.616Z"
+    },
+    "completedAt": {
+      "$date": "2025-09-24T15:53:24.616Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d4142120d8646ee46de823"
+    },
+    "userId": {
+      "$oid": "68d3e7d9d34d6c1229c4201f"
+    },
+    "walletId": {
+      "$oid": "68d3e7dad34d6c1229c4202b"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 100600000,
+    "fee": 600000,
+    "netAmount": 100000000,
+    "status": "completed",
+    "orderId": {
+      "$oid": "68d4142120d8646ee46de820"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "sell order for 100000000 shares (spot) - Fee: $600000.00",
+    "balanceBefore": 100609842.058,
+    "balanceAfter": 9842.058000000003,
+    "initiatedAt": {
+      "$date": "2025-09-24T15:54:09.780Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-24T15:54:09.780Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-24T15:54:09.780Z"
+    },
+    "completedAt": {
+      "$date": "2025-09-24T15:54:09.780Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d4143d20d8646ee46de959"
+    },
+    "userId": {
+      "$oid": "68d3e7d9d34d6c1229c4201f"
+    },
+    "walletId": {
+      "$oid": "68d3e7dad34d6c1229c4202b"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 10060000,
+    "fee": 60000,
+    "netAmount": 10000000,
+    "status": "completed",
+    "orderId": {
+      "$oid": "68d4143d20d8646ee46de954"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "sell order for 10000000 shares (futures) - Fee: $60000.00",
+    "balanceBefore": 10069842.058,
+    "balanceAfter": 9842.058000000003,
+    "initiatedAt": {
+      "$date": "2025-09-24T15:54:37.641Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-24T15:54:37.642Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-24T15:54:37.642Z"
+    },
+    "completedAt": {
+      "$date": "2025-09-24T15:54:37.642Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d415e720d8646ee46dfb28"
+    },
+    "userId": {
+      "$oid": "68d3e7d9d34d6c1229c4201f"
+    },
+    "walletId": {
+      "$oid": "68d3e7dad34d6c1229c4202b"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 1.006,
+    "fee": 0.006,
+    "netAmount": 1,
+    "status": "completed",
+    "orderId": {
+      "$oid": "68d415e620d8646ee46dfb18"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "buy order for 1 shares (spot) - Fee: $0.01",
+    "balanceBefore": 9842.058000000003,
+    "balanceAfter": 9841.052000000003,
+    "initiatedAt": {
+      "$date": "2025-09-24T16:01:43.361Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-24T16:01:43.362Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-24T16:01:43.362Z"
+    },
+    "completedAt": {
+      "$date": "2025-09-24T16:01:43.362Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d4198b6c84ffbb800e879b"
+    },
+    "userId": {
+      "$oid": "68d3e7d9d34d6c1229c4201f"
+    },
+    "walletId": {
+      "$oid": "68d3e7dad34d6c1229c4202c"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 1.006,
+    "fee": 0.006,
+    "netAmount": 1,
+    "status": "completed",
+    "orderId": {
+      "$oid": "68d4198b6c84ffbb800e8797"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "sell order for 1 shares (futures) - Fee: $0.01",
+    "balanceBefore": 1.006,
+    "balanceAfter": 0,
+    "initiatedAt": {
+      "$date": "2025-09-24T16:17:15.412Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-24T16:17:15.412Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-24T16:17:15.412Z"
+    },
+    "completedAt": {
+      "$date": "2025-09-24T16:17:15.413Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d4198f6c84ffbb800e87d1"
+    },
+    "userId": {
+      "$oid": "68d3e7d9d34d6c1229c4201f"
+    },
+    "walletId": {
+      "$oid": "68d3e7dad34d6c1229c4202c"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 0.0001516883242209764,
+    "fee": 9.047017349163603e-7,
+    "netAmount": 0.00015078362248606005,
+    "status": "completed",
+    "orderId": {
+      "$oid": "68d4198f6c84ffbb800e87cd"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "sell order for 0.00015078362248606005 shares (futures) - Fee: $0.00",
+    "balanceBefore": 0.0001516883242209764,
+    "balanceAfter": 0,
+    "initiatedAt": {
+      "$date": "2025-09-24T16:17:19.256Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-24T16:17:19.256Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-24T16:17:19.256Z"
+    },
+    "completedAt": {
+      "$date": "2025-09-24T16:17:19.256Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d419c96c84ffbb800e8a66"
+    },
+    "userId": {
+      "$oid": "68d3e7d9d34d6c1229c4201f"
+    },
+    "walletId": {
+      "$oid": "68d3e7dad34d6c1229c4202c"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 0.010081035761288555,
+    "fee": 0.000060125461796949636,
+    "netAmount": 0.010020910299491606,
+    "status": "completed",
+    "orderId": {
+      "$oid": "68d419c86c84ffbb800e8a60"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "sell order for 0.010020910299491606 shares (futures) - Fee: $0.00",
+    "balanceBefore": 0.010081035761288555,
+    "balanceAfter": 0,
+    "initiatedAt": {
+      "$date": "2025-09-24T16:18:17.132Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-24T16:18:17.132Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-24T16:18:17.132Z"
+    },
+    "completedAt": {
+      "$date": "2025-09-24T16:18:17.132Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d419d46c84ffbb800e8af9"
+    },
+    "userId": {
+      "$oid": "68d3e7d9d34d6c1229c4201f"
+    },
+    "walletId": {
+      "$oid": "68d3e7dad34d6c1229c4202c"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 0.0002676208084489432,
+    "fee": 0.0000015961479629161622,
+    "netAmount": 0.00026602466048602705,
+    "status": "completed",
+    "orderId": {
+      "$oid": "68d419d46c84ffbb800e8af5"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "sell order for 0.00026602466048602705 shares (futures) - Fee: $0.00",
+    "balanceBefore": 0.0002676208084489432,
+    "balanceAfter": 0,
+    "initiatedAt": {
+      "$date": "2025-09-24T16:18:28.490Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-24T16:18:28.491Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-24T16:18:28.491Z"
+    },
+    "completedAt": {
+      "$date": "2025-09-24T16:18:28.491Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d419da6c84ffbb800e8b48"
+    },
+    "userId": {
+      "$oid": "68d3e7d9d34d6c1229c4201f"
+    },
+    "walletId": {
+      "$oid": "68d3e7dad34d6c1229c4202c"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 0.00020725900989527858,
+    "fee": 0.000001236137235955936,
+    "netAmount": 0.00020602287265932264,
+    "status": "completed",
+    "orderId": {
+      "$oid": "68d419da6c84ffbb800e8b45"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "sell order for 0.00020602287265932264 shares (futures) - Fee: $0.00",
+    "balanceBefore": 0.00020725900989527858,
+    "balanceAfter": 0,
+    "initiatedAt": {
+      "$date": "2025-09-24T16:18:34.681Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-24T16:18:34.681Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-24T16:18:34.681Z"
+    },
+    "completedAt": {
+      "$date": "2025-09-24T16:18:34.681Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d4fa28f624f416704fb72c"
+    },
+    "userId": {
+      "$oid": "68d4f8b6f624f416704fa823"
+    },
+    "walletId": {
+      "$oid": "68d4f8b7f624f416704fa82d"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 1.006,
+    "fee": 0.006,
+    "netAmount": 1,
+    "status": "completed",
+    "orderId": {
+      "$oid": "68d4fa27f624f416704fb722"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "buy order for 1 shares (spot) - Fee: $0.01",
+    "balanceBefore": 10000,
+    "balanceAfter": 9998.994,
+    "initiatedAt": {
+      "$date": "2025-09-25T08:15:36.706Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-25T08:15:36.707Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-25T08:15:36.707Z"
+    },
+    "completedAt": {
+      "$date": "2025-09-25T08:15:36.707Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d4fa50f624f416704fb903"
+    },
+    "userId": {
+      "$oid": "68d4f8b6f624f416704fa823"
+    },
+    "walletId": {
+      "$oid": "68d4f8b7f624f416704fa82d"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 1.006,
+    "fee": 0.006,
+    "netAmount": 1,
+    "status": "completed",
+    "orderId": {
+      "$oid": "68d4fa4ff624f416704fb8f6"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "buy order for 1 shares (futures) - Fee: $0.01",
+    "balanceBefore": 9998.994,
+    "balanceAfter": 9997.988000000001,
+    "initiatedAt": {
+      "$date": "2025-09-25T08:16:16.168Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-25T08:16:16.168Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-25T08:16:16.168Z"
+    },
+    "completedAt": {
+      "$date": "2025-09-25T08:16:16.168Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d4fa59f624f416704fb97b"
+    },
+    "userId": {
+      "$oid": "68d4f8b6f624f416704fa823"
+    },
+    "walletId": {
+      "$oid": "68d4f8b7f624f416704fa82d"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 1.006,
+    "fee": 0.006,
+    "netAmount": 1,
+    "status": "completed",
+    "orderId": {
+      "$oid": "68d4fa59f624f416704fb96f"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "buy order for 1 shares (spot) - Fee: $0.01",
+    "balanceBefore": 9997.988000000001,
+    "balanceAfter": 9996.982000000002,
+    "initiatedAt": {
+      "$date": "2025-09-25T08:16:25.952Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-25T08:16:25.952Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-25T08:16:25.952Z"
+    },
+    "completedAt": {
+      "$date": "2025-09-25T08:16:25.952Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d4fa83f624f416704fbb3d"
+    },
+    "userId": {
+      "$oid": "68d4f8b6f624f416704fa823"
+    },
+    "walletId": {
+      "$oid": "68d4f8b7f624f416704fa82d"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 1.006,
+    "fee": 0.006,
+    "netAmount": 1,
+    "status": "completed",
+    "orderId": {
+      "$oid": "68d4fa82f624f416704fbb2e"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "buy order for 1 shares (futures) - Fee: $0.01",
+    "balanceBefore": 9996.982000000002,
+    "balanceAfter": 9995.976000000002,
+    "initiatedAt": {
+      "$date": "2025-09-25T08:17:07.451Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-25T08:17:07.452Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-25T08:17:07.452Z"
+    },
+    "completedAt": {
+      "$date": "2025-09-25T08:17:07.452Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d4fb94f624f416704fc5d1"
+    },
+    "userId": {
+      "$oid": "68d4f8b6f624f416704fa823"
+    },
+    "walletId": {
+      "$oid": "68d4f8b7f624f416704fa82e"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 0.0008144627864990244,
+    "fee": 0.000004857630933393784,
+    "netAmount": 0.0008096051555656306,
+    "status": "completed",
+    "orderId": {
+      "$oid": "68d4fb93f624f416704fc5bd"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "sell order for 0.0008096051555656306 shares (futures) - Fee: $0.00",
+    "balanceBefore": 0.0016192103111312612,
+    "balanceAfter": 0.0008047475246322368,
+    "initiatedAt": {
+      "$date": "2025-09-25T08:21:40.905Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-25T08:21:40.906Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-25T08:21:40.906Z"
+    },
+    "completedAt": {
+      "$date": "2025-09-25T08:21:40.906Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d4fb9bf624f416704fc61e"
+    },
+    "userId": {
+      "$oid": "68d4f8b6f624f416704fa823"
+    },
+    "walletId": {
+      "$oid": "68d4f8b7f624f416704fa82e"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 0.0007717801577316108,
+    "fee": 0.0000046030625709638816,
+    "netAmount": 0.0007671770951606469,
+    "status": "completed",
+    "orderId": {
+      "$oid": "68d4fb9af624f416704fc60f"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "sell order for 0.0007671770951606469 shares (futures) - Fee: $0.00",
+    "balanceBefore": 0.0023391017149535305,
+    "balanceAfter": 0.0015673215572219199,
+    "initiatedAt": {
+      "$date": "2025-09-25T08:21:47.334Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-25T08:21:47.334Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-25T08:21:47.334Z"
+    },
+    "completedAt": {
+      "$date": "2025-09-25T08:21:47.334Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d5028ef624f41670500a09"
+    },
+    "userId": {
+      "$oid": "68d4f8b6f624f416704fa823"
+    },
+    "walletId": {
+      "$oid": "68d4f8b7f624f416704fa82e"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 0.0008144627864990244,
+    "fee": 0.000004857630933393784,
+    "netAmount": 0.0008096051555656306,
+    "status": "completed",
+    "orderId": {
+      "$oid": "68d5028df624f416705009f9"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "sell order for 0.0008096051555656306 shares (futures) - Fee: $0.00",
+    "balanceBefore": 0.0031865318683531813,
+    "balanceAfter": 0.002372069081854157,
+    "initiatedAt": {
+      "$date": "2025-09-25T08:51:26.771Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-25T08:51:26.772Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-25T08:51:26.772Z"
+    },
+    "completedAt": {
+      "$date": "2025-09-25T08:51:26.772Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d50295f624f41670500a5d"
+    },
+    "userId": {
+      "$oid": "68d4f8b6f624f416704fa823"
+    },
+    "walletId": {
+      "$oid": "68d4f8b7f624f416704fa82e"
+    },
+    "type": "trade",
+    "asset": "USD",
+    "amount": 0.0007717801577316108,
+    "fee": 0.0000046030625709638816,
+    "netAmount": 0.0007671770951606469,
+    "status": "completed",
+    "orderId": {
+      "$oid": "68d50294f624f41670500a4f"
+    },
+    "blockchain": {
+      "confirmations": 0,
+      "requiredConfirmations": 12
+    },
+    "description": "sell order for 0.0007671770951606469 shares (futures) - Fee: $0.00",
+    "balanceBefore": 0.003906423272175451,
+    "balanceAfter": 0.0031346431144438397,
+    "initiatedAt": {
+      "$date": "2025-09-25T08:51:33.259Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-25T08:51:33.260Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-25T08:51:33.260Z"
+    },
+    "completedAt": {
+      "$date": "2025-09-25T08:51:33.260Z"
+    },
+    "__v": 0
+  }
+]

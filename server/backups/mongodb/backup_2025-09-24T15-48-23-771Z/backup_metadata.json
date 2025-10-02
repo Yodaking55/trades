@@ -1,0 +1,231 @@
+{
+  "timestamp": "2025-09-24T15:48:32.608Z",
+  "database": "Tradingdatabase",
+  "totalCollections": 37,
+  "totalDocuments": 194,
+  "collections": [
+    {
+      "collection": "marketstatistics",
+      "documents": 13,
+      "file": "marketstatistics.json",
+      "size": 11238
+    },
+    {
+      "collection": "aiinvestments",
+      "documents": 1,
+      "file": "aiinvestments.json",
+      "size": 987
+    },
+    {
+      "collection": "withdrawallimits",
+      "documents": 0,
+      "file": "withdrawallimits.json",
+      "size": 2
+    },
+    {
+      "collection": "whitelists",
+      "documents": 0,
+      "file": "whitelists.json",
+      "size": 2
+    },
+    {
+      "collection": "compliancereports",
+      "documents": 0,
+      "file": "compliancereports.json",
+      "size": 2
+    },
+    {
+      "collection": "depositmonitors",
+      "documents": 0,
+      "file": "depositmonitors.json",
+      "size": 2
+    },
+    {
+      "collection": "adminactionlogs",
+      "documents": 0,
+      "file": "adminactionlogs.json",
+      "size": 2
+    },
+    {
+      "collection": "pricealerts",
+      "documents": 0,
+      "file": "pricealerts.json",
+      "size": 2
+    },
+    {
+      "collection": "conversions",
+      "documents": 0,
+      "file": "conversions.json",
+      "size": 2
+    },
+    {
+      "collection": "users",
+      "documents": 8,
+      "file": "users.json",
+      "size": 4333
+    },
+    {
+      "collection": "notificationqueues",
+      "documents": 0,
+      "file": "notificationqueues.json",
+      "size": 2
+    },
+    {
+      "collection": "platformconfigs",
+      "documents": 5,
+      "file": "platformconfigs.json",
+      "size": 2272
+    },
+    {
+      "collection": "orders",
+      "documents": 60,
+      "file": "orders.json",
+      "size": 49295
+    },
+    {
+      "collection": "profiles",
+      "documents": 4,
+      "file": "profiles.json",
+      "size": 207328
+    },
+    {
+      "collection": "organizations",
+      "documents": 0,
+      "file": "organizations.json",
+      "size": 2
+    },
+    {
+      "collection": "invitations",
+      "documents": 0,
+      "file": "invitations.json",
+      "size": 2
+    },
+    {
+      "collection": "aitradingplans",
+      "documents": 5,
+      "file": "aitradingplans.json",
+      "size": 5569
+    },
+    {
+      "collection": "notificationtemplates",
+      "documents": 5,
+      "file": "notificationtemplates.json",
+      "size": 7389
+    },
+    {
+      "collection": "notifications",
+      "documents": 0,
+      "file": "notifications.json",
+      "size": 2
+    },
+    {
+      "collection": "tradingstatistics",
+      "documents": 0,
+      "file": "tradingstatistics.json",
+      "size": 2
+    },
+    {
+      "collection": "withdrawaladdresses",
+      "documents": 0,
+      "file": "withdrawaladdresses.json",
+      "size": 2
+    },
+    {
+      "collection": "depositaddresses",
+      "documents": 1,
+      "file": "depositaddresses.json",
+      "size": 544
+    },
+    {
+      "collection": "kycprofiles",
+      "documents": 0,
+      "file": "kycprofiles.json",
+      "size": 2
+    },
+    {
+      "collection": "mobileverificationtokens",
+      "documents": 0,
+      "file": "mobileverificationtokens.json",
+      "size": 2
+    },
+    {
+      "collection": "notificationdeliveries",
+      "documents": 0,
+      "file": "notificationdeliveries.json",
+      "size": 2
+    },
+    {
+      "collection": "wallets",
+      "documents": 13,
+      "file": "wallets.json",
+      "size": 10294
+    },
+    {
+      "collection": "notificationpreferences",
+      "documents": 0,
+      "file": "notificationpreferences.json",
+      "size": 2
+    },
+    {
+      "collection": "blockchaintransactions",
+      "documents": 0,
+      "file": "blockchaintransactions.json",
+      "size": 2
+    },
+    {
+      "collection": "quotes",
+      "documents": 13,
+      "file": "quotes.json",
+      "size": 12595
+    },
+    {
+      "collection": "transactions",
+      "documents": 59,
+      "file": "transactions.json",
+      "size": 46588
+    },
+    {
+      "collection": "platformstatistics",
+      "documents": 1,
+      "file": "platformstatistics.json",
+      "size": 922
+    },
+    {
+      "collection": "withdrawalrequests",
+      "documents": 0,
+      "file": "withdrawalrequests.json",
+      "size": 2
+    },
+    {
+      "collection": "aitransactions",
+      "documents": 1,
+      "file": "aitransactions.json",
+      "size": 785
+    },
+    {
+      "collection": "riskpolicies",
+      "documents": 0,
+      "file": "riskpolicies.json",
+      "size": 2
+    },
+    {
+      "collection": "trades",
+      "documents": 0,
+      "file": "trades.json",
+      "size": 2
+    },
+    {
+      "collection": "networkconfigurations",
+      "documents": 5,
+      "file": "networkconfigurations.json",
+      "size": 5096
+    },
+    {
+      "collection": "kycdocuments",
+      "documents": 0,
+      "file": "kycdocuments.json",
+      "size": 2
+    }
+  ],
+  "mongoVersion": "8.0.13"
+}

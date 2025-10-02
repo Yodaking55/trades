@@ -1,0 +1,297 @@
+[
+  {
+    "_id": {
+      "$oid": "68d158f1bcb355fcb09e67d0"
+    },
+    "templateId": "welcome_email",
+    "__v": 0,
+    "category": "system",
+    "content": {
+      "email": {
+        "subject": "Welcome to QuoteTrader!",
+        "htmlBody": "<h1>Welcome {{firstName}}!</h1><p>Thank you for joining QuoteTrader. Start trading inspirational quotes today!</p>",
+        "textBody": "Welcome {{firstName}}! Thank you for joining QuoteTrader."
+      },
+      "inApp": {
+        "title": "Welcome to QuoteTrader!",
+        "message": "Start your trading journey with inspirational quotes.",
+        "iconType": "welcome"
+      }
+    },
+    "createdAt": {
+      "$date": "2025-09-22T14:10:57.028Z"
+    },
+    "defaultChannels": [
+      "email",
+      "inApp"
+    ],
+    "isActive": true,
+    "name": "Welcome Email",
+    "priority": "normal",
+    "throttling": {
+      "enabled": false
+    },
+    "updatedAt": {
+      "$date": "2025-09-22T14:10:57.028Z"
+    },
+    "variables": [
+      {
+        "name": "firstName",
+        "type": "string",
+        "required": true,
+        "description": "User first name",
+        "_id": {
+          "$oid": "68d158f181b9fd9ae41f57c4"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "68d158f1bcb355fcb09e67d1"
+    },
+    "templateId": "deposit_confirmed",
+    "__v": 0,
+    "category": "wallet",
+    "content": {
+      "email": {
+        "subject": "Deposit Confirmed - {{amount}} {{currency}}",
+        "htmlBody": "<h2>Deposit Confirmed</h2><p>Your deposit of {{amount}} {{currency}} has been confirmed and added to your wallet.</p>",
+        "textBody": "Your deposit of {{amount}} {{currency}} has been confirmed."
+      },
+      "push": {
+        "title": "Deposit Confirmed",
+        "body": "{{amount}} {{currency}} added to your wallet",
+        "icon": "deposit"
+      },
+      "inApp": {
+        "title": "Deposit Confirmed",
+        "message": "{{amount}} {{currency}} has been added to your wallet",
+        "iconType": "deposit"
+      }
+    },
+    "createdAt": {
+      "$date": "2025-09-22T14:10:57.038Z"
+    },
+    "defaultChannels": [
+      "email",
+      "push",
+      "inApp"
+    ],
+    "isActive": true,
+    "name": "Deposit Confirmed",
+    "priority": "normal",
+    "throttling": {
+      "enabled": false
+    },
+    "updatedAt": {
+      "$date": "2025-09-22T14:10:57.038Z"
+    },
+    "variables": [
+      {
+        "name": "amount",
+        "type": "number",
+        "required": true,
+        "_id": {
+          "$oid": "68d158f181b9fd9ae41f57c7"
+        }
+      },
+      {
+        "name": "currency",
+        "type": "string",
+        "required": true,
+        "_id": {
+          "$oid": "68d158f181b9fd9ae41f57c8"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "68d158f1bcb355fcb09e67d2"
+    },
+    "templateId": "order_filled",
+    "__v": 0,
+    "category": "trading",
+    "content": {
+      "email": {
+        "subject": "Order Filled - {{symbol}}",
+        "htmlBody": "<h2>Order Filled</h2><p>Your {{side}} order for {{quantity}} {{symbol}} at {{price}} has been filled.</p>",
+        "textBody": "Your {{side}} order for {{quantity}} {{symbol}} at {{price}} has been filled."
+      },
+      "push": {
+        "title": "Order Filled",
+        "body": "{{side}} {{quantity}} {{symbol}} at {{price}}",
+        "icon": "trading"
+      },
+      "inApp": {
+        "title": "Order Filled",
+        "message": "Your {{side}} order for {{quantity}} {{symbol}} has been executed",
+        "iconType": "trading"
+      }
+    },
+    "createdAt": {
+      "$date": "2025-09-22T14:10:57.047Z"
+    },
+    "defaultChannels": [
+      "push",
+      "inApp"
+    ],
+    "isActive": true,
+    "name": "Order Filled",
+    "priority": "normal",
+    "throttling": {
+      "enabled": false
+    },
+    "updatedAt": {
+      "$date": "2025-09-22T14:10:57.047Z"
+    },
+    "variables": [
+      {
+        "name": "symbol",
+        "type": "string",
+        "required": true,
+        "_id": {
+          "$oid": "68d158f181b9fd9ae41f57cc"
+        }
+      },
+      {
+        "name": "side",
+        "type": "string",
+        "required": true,
+        "_id": {
+          "$oid": "68d158f181b9fd9ae41f57cd"
+        }
+      },
+      {
+        "name": "quantity",
+        "type": "number",
+        "required": true,
+        "_id": {
+          "$oid": "68d158f181b9fd9ae41f57ce"
+        }
+      },
+      {
+        "name": "price",
+        "type": "number",
+        "required": true,
+        "_id": {
+          "$oid": "68d158f181b9fd9ae41f57cf"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "68d158f1bcb355fcb09e67d3"
+    },
+    "templateId": "price_alert",
+    "__v": 0,
+    "category": "price_alert",
+    "content": {
+      "email": {
+        "subject": "Price Alert - {{symbol}}",
+        "htmlBody": "<h2>Price Alert</h2><p>{{symbol}} has reached your target price of {{targetPrice}}. Current price: {{currentPrice}}</p>",
+        "textBody": "{{symbol}} price alert: {{currentPrice}} (target: {{targetPrice}})"
+      },
+      "push": {
+        "title": "Price Alert - {{symbol}}",
+        "body": "Current: {{currentPrice}} (Target: {{targetPrice}})",
+        "icon": "alert"
+      },
+      "sms": {
+        "message": "{{symbol}} price alert: {{currentPrice}} (target: {{targetPrice}})"
+      },
+      "inApp": {
+        "title": "Price Alert",
+        "message": "{{symbol}} has reached {{currentPrice}}",
+        "iconType": "alert"
+      }
+    },
+    "createdAt": {
+      "$date": "2025-09-22T14:10:57.057Z"
+    },
+    "defaultChannels": [
+      "push",
+      "inApp"
+    ],
+    "isActive": true,
+    "name": "Price Alert",
+    "priority": "high",
+    "throttling": {
+      "enabled": false
+    },
+    "updatedAt": {
+      "$date": "2025-09-22T14:10:57.057Z"
+    },
+    "variables": [
+      {
+        "name": "symbol",
+        "type": "string",
+        "required": true,
+        "_id": {
+          "$oid": "68d158f181b9fd9ae41f57d5"
+        }
+      },
+      {
+        "name": "currentPrice",
+        "type": "number",
+        "required": true,
+        "_id": {
+          "$oid": "68d158f181b9fd9ae41f57d6"
+        }
+      },
+      {
+        "name": "targetPrice",
+        "type": "number",
+        "required": true,
+        "_id": {
+          "$oid": "68d158f181b9fd9ae41f57d7"
+        }
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "68d158f1bcb355fcb09e67d4"
+    },
+    "templateId": "kyc_approved",
+    "__v": 0,
+    "category": "kyc",
+    "content": {
+      "email": {
+        "subject": "KYC Verification Approved",
+        "htmlBody": "<h2>Verification Complete</h2><p>Your KYC verification has been approved. You now have access to all trading features.</p>",
+        "textBody": "Your KYC verification has been approved."
+      },
+      "push": {
+        "title": "KYC Approved",
+        "body": "Your account verification is complete",
+        "icon": "verification"
+      },
+      "inApp": {
+        "title": "Verification Complete",
+        "message": "Your KYC verification has been approved",
+        "iconType": "verification"
+      }
+    },
+    "createdAt": {
+      "$date": "2025-09-22T14:10:57.069Z"
+    },
+    "defaultChannels": [
+      "email",
+      "push",
+      "inApp"
+    ],
+    "isActive": true,
+    "name": "KYC Approved",
+    "priority": "normal",
+    "throttling": {
+      "enabled": false
+    },
+    "updatedAt": {
+      "$date": "2025-09-22T14:10:57.069Z"
+    },
+    "variables": []
+  }
+]

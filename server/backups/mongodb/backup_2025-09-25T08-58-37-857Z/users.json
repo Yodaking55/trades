@@ -1,0 +1,201 @@
+[
+  {
+    "_id": {
+      "$oid": "68d158e781b9fd9ae41f55bf"
+    },
+    "email": "demo@quotetrader.com",
+    "password": "$2a$10$tQ.8HQVl8lzvSAV3aiG9wusgVuUzG7QDxGqaVeQQAXii0wAEr3Jne",
+    "isAdmin": true,
+    "isVerified": true,
+    "isSuspended": false,
+    "loginAttempts": 3,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2025-09-22T14:10:47.509Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T14:02:31.980Z"
+    },
+    "lastLogin": {
+      "$date": "2025-09-22T15:00:13.474Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68d158e781b9fd9ae41f55c9"
+    },
+    "email": "admin@quotetrader.com",
+    "password": "$2a$10$VOFL7sDPUIyVSRGr9.EKMedYWXhSIszuEcJhttGObRVV15M/w5B4.",
+    "isAdmin": true,
+    "isVerified": true,
+    "isSuspended": false,
+    "loginAttempts": 0,
+    "__v": 1,
+    "createdAt": {
+      "$date": "2025-09-22T14:10:47.510Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-24T16:46:49.251Z"
+    },
+    "role": "sub_admin",
+    "lastLogin": {
+      "$date": "2025-09-24T16:46:49.250Z"
+    },
+    "permissions": []
+  },
+  {
+    "_id": {
+      "$oid": "68d158e781b9fd9ae41f55c4"
+    },
+    "email": "trader@quotetrader.com",
+    "password": "$2a$10$/xuJDvracEb8a3t3cddx5.Vi.U1StXPwVdObirownsvFvBg.aEv8G",
+    "isAdmin": false,
+    "isVerified": true,
+    "isSuspended": false,
+    "loginAttempts": 0,
+    "__v": 0,
+    "createdAt": {
+      "$date": "2025-09-22T14:10:47.510Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-22T14:13:22.917Z"
+    },
+    "lastLogin": {
+      "$date": "2025-09-22T14:13:22.917Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68d237d70e1546e5b67b8fa6"
+    },
+    "email": "nuzhatbatool10@gmail.com",
+    "password": "$2a$12$V.a3tPxb7gkL6lGwfw.RIujWgrJo4SUA6UwTNA9XVoy5hnxef1cny",
+    "isAdmin": true,
+    "isVerified": false,
+    "isSuspended": false,
+    "verificationToken": "2a6e5e5ebd3a8bb91d31c5844459808e7f0308058ec32ae01220314556c32151",
+    "createdAt": {
+      "$date": "2025-09-23T06:01:59.281Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-24T16:38:57.643Z"
+    },
+    "__v": 1,
+    "lastLogin": {
+      "$date": "2025-09-24T16:38:57.642Z"
+    },
+    "permissions": [],
+    "role": "super_admin",
+    "loginAttempts": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d26da46227ed928ef31933"
+    },
+    "email": "kyctest@example.com",
+    "password": "$2a$12$Fe2J3YGs2iabonMDMjbsRuDvWZ2YopD3DQFAxS/JDDmJrIO4przD6",
+    "isAdmin": false,
+    "isVerified": false,
+    "isSuspended": false,
+    "loginAttempts": 0,
+    "createdAt": {
+      "$date": "2025-09-23T09:51:32.096Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T09:51:32.096Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d26dda82f617e4d8de7aa6"
+    },
+    "email": "zj@gmail.com",
+    "password": "$2a$12$zt2GmoaH6pGv0NFeQh4syOmN6kALRWNKvmVm.hoAQaOGwXBfSw3yC",
+    "isAdmin": false,
+    "isVerified": false,
+    "isSuspended": false,
+    "verificationToken": "338900b898999bf7c81a07601f2633408417d52e7271de0ad271263e27afb09d",
+    "loginAttempts": 1,
+    "createdAt": {
+      "$date": "2025-09-23T09:52:26.818Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-24T07:32:26.345Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d27c9febe1246317f9f165"
+    },
+    "email": "superadmin@gmail.com",
+    "password": "$2a$12$29Gpw7CCnbQ5jkC7UsUHQuxrIJkBktc6OPHbwjZAlH4Y00ZDFnePy",
+    "role": "superadmin",
+    "isVerified": false,
+    "isSuspended": false,
+    "loginAttempts": 5,
+    "createdAt": {
+      "$date": "2025-09-23T10:55:27.971Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-24T07:11:30.010Z"
+    },
+    "__v": 0,
+    "lockUntil": {
+      "$date": "2025-09-24T09:11:30.010Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68d3e7d9d34d6c1229c4201f"
+    },
+    "email": "hotelkey.pk@gmail.com",
+    "password": "$2a$12$gDgSR6bjJECAHI8.9VvpK.No29Dh/6TL297HvdLYnc2lGsDhBIEJu",
+    "isAdmin": false,
+    "role": "user",
+    "orgId": null,
+    "invitedBy": null,
+    "permissions": [],
+    "isVerified": false,
+    "isSuspended": false,
+    "verificationToken": "c23d1fa6badcc1884e0c5e388567b434efeb6f79b176897cc8c6566ea160c0dc",
+    "createdAt": {
+      "$date": "2025-09-24T12:45:13.525Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-25T08:07:51.929Z"
+    },
+    "__v": 0,
+    "lastLogin": {
+      "$date": "2025-09-25T08:07:51.928Z"
+    },
+    "loginAttempts": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d4f8b6f624f416704fa823"
+    },
+    "email": "sasti.pk786@gmail.com",
+    "password": "$2a$12$zmVbcTDBn.qqsJls5GGmp.OUJvyoahxMcwaDbyRVSPdfPaIE3hMG6",
+    "isAdmin": false,
+    "role": "user",
+    "orgId": null,
+    "invitedBy": null,
+    "permissions": [],
+    "isVerified": false,
+    "isSuspended": false,
+    "verificationToken": "ee948649b809270499f9b013f6218ac8356240a8c0589a6d27440c5c88fc06d3",
+    "loginAttempts": 0,
+    "createdAt": {
+      "$date": "2025-09-25T08:09:26.954Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-25T08:51:08.067Z"
+    },
+    "__v": 0,
+    "lastLogin": {
+      "$date": "2025-09-25T08:51:08.066Z"
+    }
+  }
+]

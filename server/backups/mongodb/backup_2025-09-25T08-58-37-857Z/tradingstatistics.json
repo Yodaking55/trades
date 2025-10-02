@@ -1,0 +1,114 @@
+[
+  {
+    "_id": {
+      "$oid": "68d41ec34270ccd601eeed36"
+    },
+    "userId": {
+      "$oid": "68d237d70e1546e5b67b8fa6"
+    },
+    "totalTrades": 0,
+    "totalVolume": 0,
+    "totalPnL": 0,
+    "spotTrades": 0,
+    "futuresTrades": 0,
+    "binaryTrades": 0,
+    "winningTrades": 0,
+    "losingTrades": 0,
+    "winRate": 0,
+    "largestWin": 0,
+    "largestLoss": 0,
+    "averageWin": 0,
+    "averageLoss": 0,
+    "averageTradeSize": 0,
+    "maxDrawdown": 0,
+    "currentDrawdown": 0,
+    "sharpeRatio": 0,
+    "profitFactor": 0,
+    "activeTradeTime": 0,
+    "tradingDays": 0,
+    "performance24h": {
+      "trades": 0,
+      "volume": 0,
+      "pnl": 0
+    },
+    "performance7d": {
+      "trades": 0,
+      "volume": 0,
+      "pnl": 0
+    },
+    "performance30d": {
+      "trades": 0,
+      "volume": 0,
+      "pnl": 0
+    },
+    "lastUpdated": {
+      "$date": "2025-09-24T16:39:31.931Z"
+    },
+    "calculatedAt": {
+      "$date": "2025-09-24T16:39:31.931Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-24T16:39:31.933Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-24T16:39:31.933Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d4209d4270ccd601ef0694"
+    },
+    "userId": {
+      "$oid": "68d158e781b9fd9ae41f55c9"
+    },
+    "totalTrades": 0,
+    "totalVolume": 0,
+    "totalPnL": 0,
+    "spotTrades": 0,
+    "futuresTrades": 0,
+    "binaryTrades": 0,
+    "winningTrades": 0,
+    "losingTrades": 0,
+    "winRate": 0,
+    "largestWin": 0,
+    "largestLoss": 0,
+    "averageWin": 0,
+    "averageLoss": 0,
+    "averageTradeSize": 0,
+    "maxDrawdown": 0,
+    "currentDrawdown": 0,
+    "sharpeRatio": 0,
+    "profitFactor": 0,
+    "activeTradeTime": 0,
+    "tradingDays": 0,
+    "performance24h": {
+      "trades": 0,
+      "volume": 0,
+      "pnl": 0
+    },
+    "performance7d": {
+      "trades": 0,
+      "volume": 0,
+      "pnl": 0
+    },
+    "performance30d": {
+      "trades": 0,
+      "volume": 0,
+      "pnl": 0
+    },
+    "lastUpdated": {
+      "$date": "2025-09-24T16:47:25.110Z"
+    },
+    "calculatedAt": {
+      "$date": "2025-09-24T16:47:25.110Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-24T16:47:25.111Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-24T16:47:25.111Z"
+    },
+    "__v": 0
+  }
+]

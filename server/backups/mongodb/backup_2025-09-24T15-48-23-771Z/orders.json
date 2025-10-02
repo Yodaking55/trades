@@ -1,0 +1,2368 @@
+[
+  {
+    "_id": {
+      "$oid": "68d158e781b9fd9ae41f55e8"
+    },
+    "userId": {
+      "$oid": "68d158e781b9fd9ae41f55bf"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d1"
+    },
+    "type": "market",
+    "side": "sell",
+    "quantity": 80,
+    "price": 94.4124980442514,
+    "status": "cancelled",
+    "filledQuantity": 0,
+    "remainingQuantity": 80,
+    "tradingMode": "binary",
+    "leverage": 4,
+    "fees": {
+      "trading": 7.552999843540111,
+      "funding": 0,
+      "total": 7.552999843540111
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-22T14:10:47.584Z"
+    },
+    "__v": 0,
+    "createdAt": {
+      "$date": "2025-09-22T14:10:47.590Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-22T14:10:47.590Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68d158e781b9fd9ae41f55e9"
+    },
+    "userId": {
+      "$oid": "68d158e781b9fd9ae41f55bf"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d3"
+    },
+    "type": "market",
+    "side": "sell",
+    "quantity": 70,
+    "price": 59.32548086737504,
+    "status": "cancelled",
+    "filledQuantity": 0,
+    "remainingQuantity": 70,
+    "tradingMode": "spot",
+    "leverage": 1,
+    "fees": {
+      "trading": 4.152783660716253,
+      "funding": 0,
+      "total": 4.152783660716253
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-22T14:10:47.584Z"
+    },
+    "__v": 0,
+    "createdAt": {
+      "$date": "2025-09-22T14:10:47.591Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-22T14:10:47.591Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68d158e781b9fd9ae41f55eb"
+    },
+    "userId": {
+      "$oid": "68d158e781b9fd9ae41f55bf"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d6"
+    },
+    "type": "market",
+    "side": "buy",
+    "quantity": 68,
+    "price": 3350.629021938493,
+    "status": "cancelled",
+    "filledQuantity": 0,
+    "remainingQuantity": 68,
+    "tradingMode": "futures",
+    "leverage": 1,
+    "fees": {
+      "trading": 227.84277349181752,
+      "funding": 0,
+      "total": 227.84277349181752
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-22T14:10:47.585Z"
+    },
+    "__v": 0,
+    "createdAt": {
+      "$date": "2025-09-22T14:10:47.591Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-22T14:10:47.591Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68d158e781b9fd9ae41f55ec"
+    },
+    "userId": {
+      "$oid": "68d158e781b9fd9ae41f55c4"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d5"
+    },
+    "type": "market",
+    "side": "buy",
+    "quantity": 37,
+    "price": 63153.850012247174,
+    "status": "filled",
+    "filledQuantity": 0,
+    "remainingQuantity": 37,
+    "tradingMode": "spot",
+    "leverage": 1,
+    "fees": {
+      "trading": 2336.6924504531453,
+      "funding": 0,
+      "total": 2336.6924504531453
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-22T14:10:47.585Z"
+    },
+    "__v": 0,
+    "createdAt": {
+      "$date": "2025-09-22T14:10:47.591Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-22T14:10:47.591Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68d158e781b9fd9ae41f55ea"
+    },
+    "userId": {
+      "$oid": "68d158e781b9fd9ae41f55bf"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d1"
+    },
+    "type": "limit",
+    "side": "buy",
+    "quantity": 42,
+    "price": 98.34341729446564,
+    "status": "cancelled",
+    "filledQuantity": 0,
+    "remainingQuantity": 42,
+    "tradingMode": "futures",
+    "leverage": 1,
+    "fees": {
+      "trading": 4.130423526367556,
+      "funding": 0,
+      "total": 4.130423526367556
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-22T14:10:47.585Z"
+    },
+    "__v": 0,
+    "createdAt": {
+      "$date": "2025-09-22T14:10:47.591Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-22T14:10:47.591Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68d158e781b9fd9ae41f55ed"
+    },
+    "userId": {
+      "$oid": "68d158e781b9fd9ae41f55c4"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d2"
+    },
+    "type": "limit",
+    "side": "sell",
+    "quantity": 91,
+    "price": 44.145044484439914,
+    "status": "cancelled",
+    "filledQuantity": 0,
+    "remainingQuantity": 91,
+    "tradingMode": "futures",
+    "leverage": 1,
+    "fees": {
+      "trading": 4.0171990480840325,
+      "funding": 0,
+      "total": 4.0171990480840325
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-22T14:10:47.586Z"
+    },
+    "__v": 0,
+    "createdAt": {
+      "$date": "2025-09-22T14:10:47.591Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-22T16:16:07.845Z"
+    },
+    "cancelledAt": {
+      "$date": "2025-09-22T16:16:07.845Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68d158e781b9fd9ae41f55ee"
+    },
+    "userId": {
+      "$oid": "68d158e781b9fd9ae41f55c4"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d7"
+    },
+    "type": "market",
+    "side": "sell",
+    "quantity": 87,
+    "price": 393.0065247394879,
+    "status": "pending",
+    "filledQuantity": 0,
+    "remainingQuantity": 87,
+    "tradingMode": "binary",
+    "leverage": 2,
+    "fees": {
+      "trading": 34.19156765233544,
+      "funding": 0,
+      "total": 34.19156765233544
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-22T14:10:47.586Z"
+    },
+    "__v": 0,
+    "createdAt": {
+      "$date": "2025-09-22T14:10:47.591Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-22T14:10:47.591Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68d158e781b9fd9ae41f55ef"
+    },
+    "userId": {
+      "$oid": "68d158e781b9fd9ae41f55c4"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55cb"
+    },
+    "type": "limit",
+    "side": "buy",
+    "quantity": 52,
+    "price": 55.32342889730687,
+    "status": "cancelled",
+    "filledQuantity": 0,
+    "remainingQuantity": 52,
+    "tradingMode": "binary",
+    "leverage": 1,
+    "fees": {
+      "trading": 2.876818302659957,
+      "funding": 0,
+      "total": 2.876818302659957
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-22T14:10:47.587Z"
+    },
+    "__v": 0,
+    "createdAt": {
+      "$date": "2025-09-22T14:10:47.591Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-22T14:10:47.591Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68d170c7bfb604ef49a64c91"
+    },
+    "userId": {
+      "$oid": "68d158e781b9fd9ae41f55c4"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d5"
+    },
+    "type": "market",
+    "side": "buy",
+    "quantity": 1,
+    "price": 75918.63,
+    "status": "pending",
+    "filledQuantity": 0,
+    "remainingQuantity": 1,
+    "tradingMode": "binary",
+    "leverage": 1,
+    "expiryTime": {
+      "$date": "2025-09-22T15:53:39.739Z"
+    },
+    "fees": {
+      "trading": 0,
+      "funding": 0,
+      "total": 0
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-22T15:52:39.740Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-22T15:52:39.740Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-22T15:52:39.740Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d170dabfb604ef49a64d71"
+    },
+    "userId": {
+      "$oid": "68d158e781b9fd9ae41f55c4"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d6"
+    },
+    "type": "market",
+    "side": "buy",
+    "quantity": 2,
+    "price": 2253.5,
+    "status": "pending",
+    "filledQuantity": 0,
+    "remainingQuantity": 2,
+    "tradingMode": "binary",
+    "leverage": 1,
+    "expiryTime": {
+      "$date": "2025-09-22T15:53:58.505Z"
+    },
+    "fees": {
+      "trading": 0,
+      "funding": 0,
+      "total": 0
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-22T15:52:58.506Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-22T15:52:58.506Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-22T15:52:58.506Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d170fcbfb604ef49a64f1d"
+    },
+    "userId": {
+      "$oid": "68d158e781b9fd9ae41f55c4"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d6"
+    },
+    "type": "market",
+    "side": "sell",
+    "quantity": 23,
+    "price": 2253.5,
+    "status": "pending",
+    "filledQuantity": 0,
+    "remainingQuantity": 23,
+    "tradingMode": "spot",
+    "leverage": 1,
+    "fees": {
+      "trading": 0,
+      "funding": 0,
+      "total": 0
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-22T15:53:32.849Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-22T15:53:32.849Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-22T15:53:32.849Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d1710bbfb604ef49a64fc9"
+    },
+    "userId": {
+      "$oid": "68d158e781b9fd9ae41f55c4"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d6"
+    },
+    "type": "market",
+    "side": "sell",
+    "quantity": 11,
+    "price": 2253.5,
+    "status": "pending",
+    "filledQuantity": 0,
+    "remainingQuantity": 11,
+    "tradingMode": "spot",
+    "leverage": 1,
+    "fees": {
+      "trading": 0,
+      "funding": 0,
+      "total": 0
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-22T15:53:47.329Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-22T15:53:47.329Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-22T15:53:47.329Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d17119bfb604ef49a65071"
+    },
+    "userId": {
+      "$oid": "68d158e781b9fd9ae41f55c4"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d6"
+    },
+    "type": "market",
+    "side": "sell",
+    "quantity": 11,
+    "price": 2253.5,
+    "status": "pending",
+    "filledQuantity": 0,
+    "remainingQuantity": 11,
+    "tradingMode": "spot",
+    "leverage": 1,
+    "fees": {
+      "trading": 0,
+      "funding": 0,
+      "total": 0
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-22T15:54:01.316Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-22T15:54:01.316Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-22T15:54:01.316Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d1716cbfb604ef49a6543f"
+    },
+    "userId": {
+      "$oid": "68d158e781b9fd9ae41f55c4"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d6"
+    },
+    "type": "market",
+    "side": "buy",
+    "quantity": 1,
+    "price": 2253.5,
+    "status": "cancelled",
+    "filledQuantity": 0,
+    "remainingQuantity": 1,
+    "tradingMode": "futures",
+    "leverage": 1,
+    "fees": {
+      "trading": 0,
+      "funding": 0,
+      "total": 0
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-22T15:55:24.774Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-22T15:55:24.774Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-22T16:16:06.450Z"
+    },
+    "__v": 0,
+    "cancelledAt": {
+      "$date": "2025-09-22T16:16:06.450Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68d17174bfb604ef49a6549b"
+    },
+    "userId": {
+      "$oid": "68d158e781b9fd9ae41f55c4"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d6"
+    },
+    "type": "market",
+    "side": "sell",
+    "quantity": 1,
+    "price": 2253.5,
+    "status": "cancelled",
+    "filledQuantity": 0,
+    "remainingQuantity": 1,
+    "tradingMode": "futures",
+    "leverage": 1,
+    "fees": {
+      "trading": 0,
+      "funding": 0,
+      "total": 0
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-22T15:55:32.375Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-22T15:55:32.375Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-22T16:16:05.284Z"
+    },
+    "__v": 0,
+    "cancelledAt": {
+      "$date": "2025-09-22T16:16:05.283Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68d1765ba69ba9322945e933"
+    },
+    "userId": {
+      "$oid": "68d158e781b9fd9ae41f55c4"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d5"
+    },
+    "type": "market",
+    "side": "sell",
+    "quantity": 2253,
+    "price": 41515.53,
+    "status": "pending",
+    "filledQuantity": 0,
+    "remainingQuantity": 2253,
+    "tradingMode": "spot",
+    "leverage": 1,
+    "fees": {
+      "trading": 0,
+      "funding": 0,
+      "total": 0
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-22T16:16:27.642Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-22T16:16:27.643Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-22T16:16:27.643Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d17773a69ba9322945f83f"
+    },
+    "userId": {
+      "$oid": "68d158e781b9fd9ae41f55c4"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d5"
+    },
+    "type": "market",
+    "side": "sell",
+    "quantity": 12,
+    "price": 46589.51,
+    "status": "pending",
+    "filledQuantity": 0,
+    "remainingQuantity": 12,
+    "tradingMode": "spot",
+    "leverage": 1,
+    "fees": {
+      "trading": 0,
+      "funding": 0,
+      "total": 0
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-22T16:21:07.999Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-22T16:21:07.999Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-22T16:21:07.999Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d177bba69ba9322945fc11"
+    },
+    "userId": {
+      "$oid": "68d158e781b9fd9ae41f55c4"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d5"
+    },
+    "type": "market",
+    "side": "sell",
+    "quantity": 12,
+    "price": 49574.35,
+    "status": "cancelled",
+    "filledQuantity": 0,
+    "remainingQuantity": 12,
+    "tradingMode": "futures",
+    "leverage": 1,
+    "fees": {
+      "trading": 0,
+      "funding": 0,
+      "total": 0
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-22T16:22:19.456Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-22T16:22:19.456Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-22T16:22:40.160Z"
+    },
+    "__v": 0,
+    "cancelledAt": {
+      "$date": "2025-09-22T16:22:40.160Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68d2414f7cd37acde20ac379"
+    },
+    "userId": {
+      "$oid": "68d237d70e1546e5b67b8fa6"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d5"
+    },
+    "type": "market",
+    "side": "buy",
+    "quantity": 11,
+    "price": 63571.11,
+    "status": "cancelled",
+    "filledQuantity": 0,
+    "remainingQuantity": 11,
+    "tradingMode": "spot",
+    "leverage": 1,
+    "fees": {
+      "trading": 0,
+      "funding": 0,
+      "total": 0
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-23T06:42:23.104Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T06:42:23.107Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T08:01:41.856Z"
+    },
+    "__v": 0,
+    "cancelledAt": {
+      "$date": "2025-09-23T08:01:41.854Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68d241587cd37acde20ac3de"
+    },
+    "userId": {
+      "$oid": "68d237d70e1546e5b67b8fa6"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d5"
+    },
+    "type": "market",
+    "side": "sell",
+    "quantity": 111,
+    "price": 63560.89,
+    "status": "cancelled",
+    "filledQuantity": 0,
+    "remainingQuantity": 111,
+    "tradingMode": "spot",
+    "leverage": 1,
+    "fees": {
+      "trading": 0,
+      "funding": 0,
+      "total": 0
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-23T06:42:32.950Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T06:42:32.951Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T08:01:40.707Z"
+    },
+    "__v": 0,
+    "cancelledAt": {
+      "$date": "2025-09-23T08:01:40.707Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68d241637cd37acde20ac44c"
+    },
+    "userId": {
+      "$oid": "68d237d70e1546e5b67b8fa6"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d5"
+    },
+    "type": "market",
+    "side": "buy",
+    "quantity": 111,
+    "price": 62348.36,
+    "status": "cancelled",
+    "filledQuantity": 0,
+    "remainingQuantity": 111,
+    "tradingMode": "futures",
+    "leverage": 5,
+    "fees": {
+      "trading": 0,
+      "funding": 0,
+      "total": 0
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-23T06:42:43.679Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T06:42:43.680Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T06:51:54.848Z"
+    },
+    "__v": 0,
+    "cancelledAt": {
+      "$date": "2025-09-23T06:51:54.848Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68d2416f7cd37acde20ac4bd"
+    },
+    "userId": {
+      "$oid": "68d237d70e1546e5b67b8fa6"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d5"
+    },
+    "type": "market",
+    "side": "sell",
+    "quantity": 1111,
+    "price": 61363.97,
+    "status": "cancelled",
+    "filledQuantity": 0,
+    "remainingQuantity": 1111,
+    "tradingMode": "futures",
+    "leverage": 5,
+    "fees": {
+      "trading": 0,
+      "funding": 0,
+      "total": 0
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-23T06:42:55.323Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T06:42:55.324Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T06:51:53.528Z"
+    },
+    "__v": 0,
+    "cancelledAt": {
+      "$date": "2025-09-23T06:51:53.527Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68d241797cd37acde20ac528"
+    },
+    "userId": {
+      "$oid": "68d237d70e1546e5b67b8fa6"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d5"
+    },
+    "type": "market",
+    "side": "buy",
+    "quantity": 11,
+    "price": 61764.88,
+    "status": "cancelled",
+    "filledQuantity": 0,
+    "remainingQuantity": 11,
+    "tradingMode": "binary",
+    "leverage": 1,
+    "expiryTime": {
+      "$date": "2025-09-23T06:44:05.022Z"
+    },
+    "fees": {
+      "trading": 0,
+      "funding": 0,
+      "total": 0
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-23T06:43:05.022Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T06:43:05.023Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T08:01:17.266Z"
+    },
+    "__v": 0,
+    "cancelledAt": {
+      "$date": "2025-09-23T08:01:17.266Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68d2419e7cd37acde20ac69c"
+    },
+    "userId": {
+      "$oid": "68d237d70e1546e5b67b8fa6"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d5"
+    },
+    "type": "market",
+    "side": "buy",
+    "quantity": 11,
+    "price": 62087.3,
+    "status": "cancelled",
+    "filledQuantity": 0,
+    "remainingQuantity": 11,
+    "tradingMode": "binary",
+    "leverage": 1,
+    "expiryTime": {
+      "$date": "2025-09-23T06:44:42.774Z"
+    },
+    "fees": {
+      "trading": 0,
+      "funding": 0,
+      "total": 0
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-23T06:43:42.774Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T06:43:42.775Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T08:01:14.744Z"
+    },
+    "__v": 0,
+    "cancelledAt": {
+      "$date": "2025-09-23T08:01:14.744Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68d241a47cd37acde20ac6db"
+    },
+    "userId": {
+      "$oid": "68d237d70e1546e5b67b8fa6"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d5"
+    },
+    "type": "market",
+    "side": "buy",
+    "quantity": 12,
+    "price": 61235.58,
+    "status": "cancelled",
+    "filledQuantity": 0,
+    "remainingQuantity": 12,
+    "tradingMode": "binary",
+    "leverage": 1,
+    "expiryTime": {
+      "$date": "2025-09-23T06:44:48.366Z"
+    },
+    "fees": {
+      "trading": 0,
+      "funding": 0,
+      "total": 0
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-23T06:43:48.366Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T06:43:48.366Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T08:01:13.383Z"
+    },
+    "__v": 0,
+    "cancelledAt": {
+      "$date": "2025-09-23T08:01:13.383Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68d241fc7cd37acde20aca43"
+    },
+    "userId": {
+      "$oid": "68d237d70e1546e5b67b8fa6"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d7"
+    },
+    "type": "market",
+    "side": "sell",
+    "quantity": 1,
+    "price": 621.58,
+    "status": "cancelled",
+    "filledQuantity": 0,
+    "remainingQuantity": 1,
+    "tradingMode": "futures",
+    "leverage": 1,
+    "fees": {
+      "trading": 0,
+      "funding": 0,
+      "total": 0
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-23T06:45:16.860Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T06:45:16.861Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T06:51:51.155Z"
+    },
+    "__v": 0,
+    "cancelledAt": {
+      "$date": "2025-09-23T06:51:51.154Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68d2513537d13eaaf2ae6604"
+    },
+    "userId": {
+      "$oid": "68d237d70e1546e5b67b8fa6"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d5"
+    },
+    "type": "market",
+    "side": "buy",
+    "quantity": 12,
+    "price": 54905.64,
+    "status": "cancelled",
+    "filledQuantity": 0,
+    "remainingQuantity": 12,
+    "tradingMode": "spot",
+    "leverage": 1,
+    "fees": {
+      "trading": 0,
+      "funding": 0,
+      "total": 0
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-23T07:50:13.780Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T07:50:13.782Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T08:01:38.570Z"
+    },
+    "__v": 0,
+    "cancelledAt": {
+      "$date": "2025-09-23T08:01:38.570Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68d2514937d13eaaf2ae66dc"
+    },
+    "userId": {
+      "$oid": "68d237d70e1546e5b67b8fa6"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d5"
+    },
+    "type": "market",
+    "side": "buy",
+    "quantity": 121,
+    "price": 52907.28,
+    "status": "cancelled",
+    "filledQuantity": 0,
+    "remainingQuantity": 121,
+    "tradingMode": "spot",
+    "leverage": 1,
+    "fees": {
+      "trading": 0,
+      "funding": 0,
+      "total": 0
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-23T07:50:33.881Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T07:50:33.881Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T08:01:36.595Z"
+    },
+    "__v": 0,
+    "cancelledAt": {
+      "$date": "2025-09-23T08:01:36.594Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68d2515f37d13eaaf2ae67cd"
+    },
+    "userId": {
+      "$oid": "68d237d70e1546e5b67b8fa6"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d5"
+    },
+    "type": "market",
+    "side": "buy",
+    "quantity": 1,
+    "price": 53605,
+    "status": "cancelled",
+    "filledQuantity": 0,
+    "remainingQuantity": 1,
+    "tradingMode": "futures",
+    "leverage": 1,
+    "fees": {
+      "trading": 0,
+      "funding": 0,
+      "total": 0
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-23T07:50:55.467Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T07:50:55.468Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T08:01:27.787Z"
+    },
+    "__v": 0,
+    "cancelledAt": {
+      "$date": "2025-09-23T08:01:27.786Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68d2516737d13eaaf2ae682f"
+    },
+    "userId": {
+      "$oid": "68d237d70e1546e5b67b8fa6"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d5"
+    },
+    "type": "market",
+    "side": "buy",
+    "quantity": 12,
+    "price": 52628,
+    "status": "cancelled",
+    "filledQuantity": 0,
+    "remainingQuantity": 12,
+    "tradingMode": "binary",
+    "leverage": 1,
+    "expiryTime": {
+      "$date": "2025-09-23T07:52:03.535Z"
+    },
+    "fees": {
+      "trading": 0,
+      "funding": 0,
+      "total": 0
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-23T07:51:03.537Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T07:51:03.538Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T08:01:11.829Z"
+    },
+    "__v": 0,
+    "cancelledAt": {
+      "$date": "2025-09-23T08:01:11.828Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68d254e4fa11bd0e055fe26d"
+    },
+    "userId": {
+      "$oid": "68d237d70e1546e5b67b8fa6"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d5"
+    },
+    "type": "market",
+    "side": "buy",
+    "quantity": 1,
+    "price": 61058.94,
+    "status": "cancelled",
+    "filledQuantity": 0,
+    "remainingQuantity": 1,
+    "tradingMode": "spot",
+    "leverage": 1,
+    "fees": {
+      "trading": 0,
+      "funding": 0,
+      "total": 0
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-23T08:05:56.428Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T08:05:56.430Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T08:07:34.595Z"
+    },
+    "__v": 0,
+    "cancelledAt": {
+      "$date": "2025-09-23T08:07:34.595Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68d254f3fa11bd0e055fe2fd"
+    },
+    "userId": {
+      "$oid": "68d237d70e1546e5b67b8fa6"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d5"
+    },
+    "type": "market",
+    "side": "buy",
+    "quantity": 1,
+    "price": 59152,
+    "status": "cancelled",
+    "filledQuantity": 0,
+    "remainingQuantity": 1,
+    "tradingMode": "futures",
+    "leverage": 1,
+    "fees": {
+      "trading": 0,
+      "funding": 0,
+      "total": 0
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-23T08:06:11.509Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T08:06:11.510Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T08:07:39.881Z"
+    },
+    "__v": 0,
+    "cancelledAt": {
+      "$date": "2025-09-23T08:07:39.880Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68d25501fa11bd0e055fe392"
+    },
+    "userId": {
+      "$oid": "68d237d70e1546e5b67b8fa6"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d5"
+    },
+    "type": "market",
+    "side": "buy",
+    "quantity": 1,
+    "price": 60201.16,
+    "status": "cancelled",
+    "filledQuantity": 0,
+    "remainingQuantity": 1,
+    "tradingMode": "binary",
+    "leverage": 1,
+    "expiryTime": {
+      "$date": "2025-09-23T08:07:25.817Z"
+    },
+    "fees": {
+      "trading": 0,
+      "funding": 0,
+      "total": 0
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-23T08:06:25.818Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T08:06:25.819Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T08:07:28.907Z"
+    },
+    "__v": 0,
+    "cancelledAt": {
+      "$date": "2025-09-23T08:07:28.906Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68d257e67000421968e77f0f"
+    },
+    "userId": {
+      "$oid": "68d237d70e1546e5b67b8fa6"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d5"
+    },
+    "type": "market",
+    "side": "buy",
+    "quantity": 1,
+    "price": 61456.11,
+    "status": "filled",
+    "filledQuantity": 0,
+    "remainingQuantity": 1,
+    "tradingMode": "futures",
+    "leverage": 1,
+    "fees": {
+      "trading": 0,
+      "funding": 0,
+      "total": 0
+    },
+    "filledAt": {
+      "$date": "2025-09-23T08:18:46.573Z"
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-23T08:18:46.576Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T08:18:46.579Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T08:18:46.579Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d2580a7000421968e78080"
+    },
+    "userId": {
+      "$oid": "68d237d70e1546e5b67b8fa6"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d5"
+    },
+    "type": "market",
+    "side": "buy",
+    "quantity": 1,
+    "price": 61773.06,
+    "status": "filled",
+    "filledQuantity": 0,
+    "remainingQuantity": 1,
+    "tradingMode": "spot",
+    "leverage": 1,
+    "fees": {
+      "trading": 0,
+      "funding": 0,
+      "total": 0
+    },
+    "filledAt": {
+      "$date": "2025-09-23T08:19:22.625Z"
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-23T08:19:22.626Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T08:19:22.626Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T08:19:22.626Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d258147000421968e780e3"
+    },
+    "userId": {
+      "$oid": "68d237d70e1546e5b67b8fa6"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d5"
+    },
+    "type": "market",
+    "side": "sell",
+    "quantity": 1,
+    "price": 60685.85,
+    "status": "filled",
+    "filledQuantity": 0,
+    "remainingQuantity": 1,
+    "tradingMode": "spot",
+    "leverage": 1,
+    "fees": {
+      "trading": 0,
+      "funding": 0,
+      "total": 0
+    },
+    "filledAt": {
+      "$date": "2025-09-23T08:19:32.699Z"
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-23T08:19:32.700Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T08:19:32.701Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T08:19:32.701Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d2582b7000421968e781d0"
+    },
+    "userId": {
+      "$oid": "68d237d70e1546e5b67b8fa6"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d5"
+    },
+    "type": "market",
+    "side": "buy",
+    "quantity": 1,
+    "price": 63863.67,
+    "status": "filled",
+    "filledQuantity": 0,
+    "remainingQuantity": 1,
+    "tradingMode": "binary",
+    "leverage": 1,
+    "expiryTime": {
+      "$date": "2025-09-23T08:20:55.541Z"
+    },
+    "fees": {
+      "trading": 0,
+      "funding": 0,
+      "total": 0
+    },
+    "filledAt": {
+      "$date": "2025-09-23T08:19:55.541Z"
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-23T08:19:55.542Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T08:19:55.543Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T08:19:55.543Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d25b96092dea39e350354d"
+    },
+    "userId": {
+      "$oid": "68d237d70e1546e5b67b8fa6"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d5"
+    },
+    "type": "market",
+    "side": "buy",
+    "quantity": 1,
+    "price": 79589.73,
+    "status": "filled",
+    "filledQuantity": 0,
+    "remainingQuantity": 1,
+    "tradingMode": "spot",
+    "leverage": 1,
+    "fees": {
+      "trading": 0,
+      "funding": 0,
+      "total": 0
+    },
+    "filledAt": {
+      "$date": "2025-09-23T08:34:30.955Z"
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-23T08:34:30.956Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T08:34:30.957Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T08:34:30.957Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d25b9e092dea39e35035b4"
+    },
+    "userId": {
+      "$oid": "68d237d70e1546e5b67b8fa6"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d5"
+    },
+    "type": "market",
+    "side": "buy",
+    "quantity": 1,
+    "price": 80567.29,
+    "status": "filled",
+    "filledQuantity": 0,
+    "remainingQuantity": 1,
+    "tradingMode": "futures",
+    "leverage": 1,
+    "fees": {
+      "trading": 0,
+      "funding": 0,
+      "total": 0
+    },
+    "filledAt": {
+      "$date": "2025-09-23T08:34:38.942Z"
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-23T08:34:38.943Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T08:34:38.943Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T08:34:38.943Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d25ba4092dea39e3503600"
+    },
+    "userId": {
+      "$oid": "68d237d70e1546e5b67b8fa6"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d5"
+    },
+    "type": "market",
+    "side": "buy",
+    "quantity": 1,
+    "price": 80915.51,
+    "status": "filled",
+    "filledQuantity": 0,
+    "remainingQuantity": 1,
+    "tradingMode": "binary",
+    "leverage": 1,
+    "expiryTime": {
+      "$date": "2025-09-23T09:04:44.363Z"
+    },
+    "fees": {
+      "trading": 0,
+      "funding": 0,
+      "total": 0
+    },
+    "filledAt": {
+      "$date": "2025-09-23T08:34:44.362Z"
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-23T08:34:44.363Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T08:34:44.363Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T08:34:44.363Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d25c9e7bfc78c2f9f29a97"
+    },
+    "userId": {
+      "$oid": "68d237d70e1546e5b67b8fa6"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d5"
+    },
+    "type": "market",
+    "side": "buy",
+    "quantity": 1,
+    "price": 85516.9,
+    "status": "filled",
+    "filledQuantity": 0,
+    "remainingQuantity": 1,
+    "tradingMode": "spot",
+    "leverage": 1,
+    "fees": {
+      "trading": 0,
+      "funding": 0,
+      "total": 0
+    },
+    "filledAt": {
+      "$date": "2025-09-23T08:38:54.766Z"
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-23T08:38:54.769Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T08:38:54.771Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T08:38:54.771Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d26e6b82f617e4d8de813b"
+    },
+    "userId": {
+      "$oid": "68d26dda82f617e4d8de7aa6"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d5"
+    },
+    "type": "market",
+    "side": "buy",
+    "quantity": 0.008,
+    "price": 61305.82,
+    "status": "filled",
+    "filledQuantity": 0,
+    "remainingQuantity": 0.008,
+    "tradingMode": "binary",
+    "leverage": 1,
+    "expiryTime": {
+      "$date": "2025-09-23T09:59:51.867Z"
+    },
+    "fees": {
+      "trading": 0,
+      "funding": 0,
+      "total": 0
+    },
+    "filledAt": {
+      "$date": "2025-09-23T09:54:51.867Z"
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-23T09:54:51.869Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T09:54:51.870Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T09:54:51.870Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d26e7d82f617e4d8de820b"
+    },
+    "userId": {
+      "$oid": "68d26dda82f617e4d8de7aa6"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d5"
+    },
+    "type": "market",
+    "side": "buy",
+    "quantity": 1,
+    "price": 56371.77,
+    "status": "filled",
+    "filledQuantity": 0,
+    "remainingQuantity": 1,
+    "tradingMode": "binary",
+    "leverage": 1,
+    "expiryTime": {
+      "$date": "2025-09-23T09:56:09.322Z"
+    },
+    "fees": {
+      "trading": 0,
+      "funding": 0,
+      "total": 0
+    },
+    "filledAt": {
+      "$date": "2025-09-23T09:55:09.322Z"
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-23T09:55:09.324Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T09:55:09.326Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T09:55:09.326Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d26eb282f617e4d8de8478"
+    },
+    "userId": {
+      "$oid": "68d26dda82f617e4d8de7aa6"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d5"
+    },
+    "type": "market",
+    "side": "buy",
+    "quantity": 0.01,
+    "price": 56344.26,
+    "status": "filled",
+    "filledQuantity": 0,
+    "remainingQuantity": 0.01,
+    "tradingMode": "binary",
+    "leverage": 1,
+    "expiryTime": {
+      "$date": "2025-09-23T09:57:02.634Z"
+    },
+    "fees": {
+      "trading": 0,
+      "funding": 0,
+      "total": 0
+    },
+    "filledAt": {
+      "$date": "2025-09-23T09:56:02.634Z"
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-23T09:56:02.634Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T09:56:02.635Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T09:56:02.635Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d26ec582f617e4d8de854e"
+    },
+    "userId": {
+      "$oid": "68d26dda82f617e4d8de7aa6"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d5"
+    },
+    "type": "market",
+    "side": "buy",
+    "quantity": 0.01,
+    "price": 60241.3,
+    "status": "filled",
+    "filledQuantity": 0,
+    "remainingQuantity": 0.01,
+    "tradingMode": "binary",
+    "leverage": 1,
+    "expiryTime": {
+      "$date": "2025-09-23T09:57:21.047Z"
+    },
+    "fees": {
+      "trading": 0,
+      "funding": 0,
+      "total": 0
+    },
+    "filledAt": {
+      "$date": "2025-09-23T09:56:21.047Z"
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-23T09:56:21.048Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-23T09:56:21.049Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-23T09:56:21.049Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d3f6acd34d6c1229c4a205"
+    },
+    "userId": {
+      "$oid": "68d3e7d9d34d6c1229c4201f"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d5"
+    },
+    "type": "market",
+    "side": "buy",
+    "quantity": 1,
+    "price": 9574.97,
+    "status": "filled",
+    "filledQuantity": 1,
+    "remainingQuantity": 0,
+    "tradingMode": "futures",
+    "walletType": "demo",
+    "leverage": 1,
+    "fees": {
+      "trading": 57.449819999999995,
+      "funding": 0,
+      "total": 57.449819999999995
+    },
+    "filledAt": {
+      "$date": "2025-09-24T13:48:28.029Z"
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-24T13:48:28.030Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-24T13:48:28.031Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-24T13:48:28.031Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d3f9a420d8646ee46ccc16"
+    },
+    "userId": {
+      "$oid": "68d3e7d9d34d6c1229c4201f"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d5"
+    },
+    "type": "market",
+    "side": "buy",
+    "quantity": 0.00015078362248606005,
+    "dollarAmount": 1,
+    "price": 6632.02,
+    "status": "filled",
+    "filledQuantity": 0.00015078362248606005,
+    "remainingQuantity": 0,
+    "tradingMode": "futures",
+    "walletType": "demo",
+    "leverage": 1,
+    "fees": {
+      "trading": 0.006,
+      "funding": 0,
+      "total": 0.006
+    },
+    "filledAt": {
+      "$date": "2025-09-24T14:01:08.041Z"
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-24T14:01:08.043Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-24T14:01:08.044Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-24T14:01:08.044Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d3f9b020d8646ee46cccb4"
+    },
+    "userId": {
+      "$oid": "68d3e7d9d34d6c1229c4201f"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d5"
+    },
+    "type": "market",
+    "side": "buy",
+    "quantity": 0.00014639702287014291,
+    "dollarAmount": 1,
+    "price": 6830.74,
+    "status": "filled",
+    "filledQuantity": 0.00014639702287014291,
+    "remainingQuantity": 0,
+    "tradingMode": "spot",
+    "walletType": "demo",
+    "leverage": 1,
+    "fees": {
+      "trading": 0.006,
+      "funding": 0,
+      "total": 0.006
+    },
+    "filledAt": {
+      "$date": "2025-09-24T14:01:20.976Z"
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-24T14:01:20.977Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-24T14:01:20.978Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-24T14:01:20.978Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d3f9c720d8646ee46ccdbc"
+    },
+    "userId": {
+      "$oid": "68d3e7d9d34d6c1229c4201f"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d5"
+    },
+    "type": "market",
+    "side": "sell",
+    "quantity": 0.00013912211165105948,
+    "dollarAmount": 1,
+    "price": 7187.93,
+    "status": "filled",
+    "filledQuantity": 0.00013912211165105948,
+    "remainingQuantity": 0,
+    "tradingMode": "futures",
+    "walletType": "demo",
+    "leverage": 1,
+    "fees": {
+      "trading": 0.006,
+      "funding": 0,
+      "total": 0.006
+    },
+    "filledAt": {
+      "$date": "2025-09-24T14:01:43.558Z"
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-24T14:01:43.558Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-24T14:01:43.559Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-24T14:01:43.559Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d3f9d620d8646ee46cce68"
+    },
+    "userId": {
+      "$oid": "68d3e7d9d34d6c1229c4201f"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d5"
+    },
+    "type": "market",
+    "side": "sell",
+    "quantity": 0.0001434662596050661,
+    "dollarAmount": 1,
+    "price": 6970.28,
+    "status": "filled",
+    "filledQuantity": 0.0001434662596050661,
+    "remainingQuantity": 0,
+    "tradingMode": "spot",
+    "walletType": "demo",
+    "leverage": 1,
+    "fees": {
+      "trading": 0.006,
+      "funding": 0,
+      "total": 0.006
+    },
+    "filledAt": {
+      "$date": "2025-09-24T14:01:58.300Z"
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-24T14:01:58.301Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-24T14:01:58.301Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-24T14:01:58.301Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d3ff0620d8646ee46d0660"
+    },
+    "userId": {
+      "$oid": "68d3e7d9d34d6c1229c4201f"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d5"
+    },
+    "type": "market",
+    "side": "buy",
+    "quantity": 0.00020602287265932264,
+    "dollarAmount": 1,
+    "price": 4853.83,
+    "status": "filled",
+    "filledQuantity": 0.00020602287265932264,
+    "remainingQuantity": 0,
+    "tradingMode": "futures",
+    "walletType": "demo",
+    "leverage": 1,
+    "fees": {
+      "trading": 0.006,
+      "funding": 0,
+      "total": 0.006
+    },
+    "filledAt": {
+      "$date": "2025-09-24T14:24:06.509Z"
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-24T14:24:06.509Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-24T14:24:06.510Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-24T14:24:06.510Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d4006620d8646ee46d1525"
+    },
+    "userId": {
+      "$oid": "68d3e7d9d34d6c1229c4201f"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d5"
+    },
+    "type": "market",
+    "side": "buy",
+    "quantity": 0.00017764892309222823,
+    "dollarAmount": 1,
+    "price": 5629.08,
+    "status": "filled",
+    "filledQuantity": 0.00017764892309222823,
+    "remainingQuantity": 0,
+    "tradingMode": "spot",
+    "walletType": "demo",
+    "leverage": 1,
+    "fees": {
+      "trading": 0.006,
+      "funding": 0,
+      "total": 0.006
+    },
+    "filledAt": {
+      "$date": "2025-09-24T14:29:58.768Z"
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-24T14:29:58.769Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-24T14:29:58.770Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-24T14:29:58.770Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d401fd20d8646ee46d26fd"
+    },
+    "userId": {
+      "$oid": "68d3e7d9d34d6c1229c4201f"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d5"
+    },
+    "type": "market",
+    "side": "buy",
+    "quantity": 0.0002580918239091104,
+    "dollarAmount": 1,
+    "price": 3874.59,
+    "status": "filled",
+    "filledQuantity": 0.0002580918239091104,
+    "remainingQuantity": 0,
+    "tradingMode": "spot",
+    "walletType": "demo",
+    "leverage": 1,
+    "fees": {
+      "trading": 0.006,
+      "funding": 0,
+      "total": 0.006
+    },
+    "filledAt": {
+      "$date": "2025-09-24T14:36:45.812Z"
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-24T14:36:45.813Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-24T14:36:45.813Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-24T14:36:45.813Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d4020920d8646ee46d279b"
+    },
+    "userId": {
+      "$oid": "68d3e7d9d34d6c1229c4201f"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d5"
+    },
+    "type": "market",
+    "side": "buy",
+    "quantity": 0.00026602466048602705,
+    "dollarAmount": 1,
+    "price": 3759.05,
+    "status": "filled",
+    "filledQuantity": 0.00026602466048602705,
+    "remainingQuantity": 0,
+    "tradingMode": "futures",
+    "walletType": "demo",
+    "leverage": 1,
+    "fees": {
+      "trading": 0.006,
+      "funding": 0,
+      "total": 0.006
+    },
+    "filledAt": {
+      "$date": "2025-09-24T14:36:57.765Z"
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-24T14:36:57.766Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-24T14:36:57.766Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-24T14:36:57.766Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d407eb20d8646ee46d65e5"
+    },
+    "userId": {
+      "$oid": "68d3e7d9d34d6c1229c4201f"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d5"
+    },
+    "type": "market",
+    "side": "sell",
+    "quantity": 0.042815814850530376,
+    "dollarAmount": 111,
+    "price": 2592.5,
+    "status": "filled",
+    "filledQuantity": 0.042815814850530376,
+    "remainingQuantity": 0,
+    "tradingMode": "futures",
+    "walletType": "demo",
+    "leverage": 1,
+    "fees": {
+      "trading": 0.666,
+      "funding": 0,
+      "total": 0.666
+    },
+    "filledAt": {
+      "$date": "2025-09-24T15:02:03.916Z"
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-24T15:02:03.916Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-24T15:02:03.917Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-24T15:02:03.917Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d4080720d8646ee46d670f"
+    },
+    "userId": {
+      "$oid": "68d3e7d9d34d6c1229c4201f"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d5"
+    },
+    "type": "market",
+    "side": "sell",
+    "quantity": 0.008518758305789348,
+    "dollarAmount": 25,
+    "price": 2934.7,
+    "status": "filled",
+    "filledQuantity": 0.008518758305789348,
+    "remainingQuantity": 0,
+    "tradingMode": "futures",
+    "walletType": "demo",
+    "leverage": 100,
+    "fees": {
+      "trading": 0.15,
+      "funding": 0,
+      "total": 0.15
+    },
+    "filledAt": {
+      "$date": "2025-09-24T15:02:31.076Z"
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-24T15:02:31.077Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-24T15:02:31.077Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-24T15:02:31.077Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d4081220d8646ee46d6792"
+    },
+    "userId": {
+      "$oid": "68d3e7d9d34d6c1229c4201f"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d5"
+    },
+    "type": "market",
+    "side": "buy",
+    "quantity": 0.010020910299491606,
+    "dollarAmount": 30,
+    "price": 2993.74,
+    "status": "filled",
+    "filledQuantity": 0.010020910299491606,
+    "remainingQuantity": 0,
+    "tradingMode": "futures",
+    "walletType": "demo",
+    "leverage": 100,
+    "fees": {
+      "trading": 0.18,
+      "funding": 0,
+      "total": 0.18
+    },
+    "filledAt": {
+      "$date": "2025-09-24T15:02:42.248Z"
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-24T15:02:42.249Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-24T15:02:42.249Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-24T15:02:42.249Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d4082120d8646ee46d684b"
+    },
+    "userId": {
+      "$oid": "68d3e7d9d34d6c1229c4201f"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d5"
+    },
+    "type": "market",
+    "side": "buy",
+    "quantity": 0.04267913961630413,
+    "dollarAmount": 123,
+    "price": 2881.97,
+    "status": "filled",
+    "filledQuantity": 0.04267913961630413,
+    "remainingQuantity": 0,
+    "tradingMode": "spot",
+    "walletType": "demo",
+    "leverage": 1,
+    "fees": {
+      "trading": 0.738,
+      "funding": 0,
+      "total": 0.738
+    },
+    "filledAt": {
+      "$date": "2025-09-24T15:02:57.070Z"
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-24T15:02:57.071Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-24T15:02:57.071Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-24T15:02:57.071Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d4082a20d8646ee46d68c4"
+    },
+    "userId": {
+      "$oid": "68d3e7d9d34d6c1229c4201f"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d5"
+    },
+    "type": "market",
+    "side": "sell",
+    "quantity": 0.043345285073270866,
+    "dollarAmount": 125,
+    "price": 2883.82,
+    "status": "filled",
+    "filledQuantity": 0.043345285073270866,
+    "remainingQuantity": 0,
+    "tradingMode": "spot",
+    "walletType": "demo",
+    "leverage": 1,
+    "fees": {
+      "trading": 0.75,
+      "funding": 0,
+      "total": 0.75
+    },
+    "filledAt": {
+      "$date": "2025-09-24T15:03:06.790Z"
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-24T15:03:06.791Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-24T15:03:06.791Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-24T15:03:06.791Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d411d320d8646ee46dcf90"
+    },
+    "userId": {
+      "$oid": "68d3e7d9d34d6c1229c4201f"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d5"
+    },
+    "type": "market",
+    "side": "sell",
+    "quantity": 0.0000023761942847265385,
+    "dollarAmount": 0.010020910299491606,
+    "price": 4217.21,
+    "status": "filled",
+    "filledQuantity": 0.0000023761942847265385,
+    "remainingQuantity": 0,
+    "tradingMode": "futures",
+    "walletType": "real",
+    "leverage": 100,
+    "fees": {
+      "trading": 0.000060125461796949636,
+      "funding": 0,
+      "total": 0.000060125461796949636
+    },
+    "filledAt": {
+      "$date": "2025-09-24T15:44:19.768Z"
+    },
+    "source": "web",
+    "placedAt": {
+      "$date": "2025-09-24T15:44:19.769Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-24T15:44:19.770Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-24T15:44:19.770Z"
+    },
+    "__v": 0
+  }
+]

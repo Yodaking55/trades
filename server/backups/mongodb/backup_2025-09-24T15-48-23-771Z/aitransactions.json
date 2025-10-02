@@ -1,0 +1,37 @@
+[
+  {
+    "_id": {
+      "$oid": "68d396ae6ea8b13f25a571e3"
+    },
+    "userId": {
+      "$oid": "68d237d70e1546e5b67b8fa6"
+    },
+    "investmentId": {
+      "$oid": "68d396ae6ea8b13f25a571d7"
+    },
+    "planId": {
+      "$oid": "68d2ab3cfd207fd47b4782c0"
+    },
+    "type": "deposit",
+    "amount": 2000,
+    "asset": "USD",
+    "status": "completed",
+    "walletType": "demo",
+    "description": "Initial investment in 1 Day AI Trading AI trading plan",
+    "balanceBefore": 10000,
+    "balanceAfter": 8000,
+    "aiTradingData": {
+      "trades": []
+    },
+    "processedAt": {
+      "$date": "2025-09-24T06:58:54.959Z"
+    },
+    "createdAt": {
+      "$date": "2025-09-24T06:58:54.961Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-24T06:58:54.961Z"
+    },
+    "__v": 0
+  }
+]

@@ -1,0 +1,117 @@
+[
+  {
+    "_id": {
+      "$oid": "68d158e9bcb355fcb09e67b8"
+    },
+    "key": "wallet_demo_initial_balance",
+    "__v": 0,
+    "description": "Initial USD balance for demo wallets",
+    "updatedAt": {
+      "$date": "2025-09-22T14:10:49.615Z"
+    },
+    "value": 100000
+  },
+  {
+    "_id": {
+      "$oid": "68d158e9bcb355fcb09e67b9"
+    },
+    "key": "wallet_supported_currencies",
+    "__v": 0,
+    "description": "List of supported wallet currencies",
+    "updatedAt": {
+      "$date": "2025-09-22T14:10:49.654Z"
+    },
+    "value": [
+      "USD",
+      "BTC",
+      "ETH",
+      "USDT",
+      "USDC",
+      "BNB",
+      "POL",
+      "SOL",
+      "TRON"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "68d158e9bcb355fcb09e67ba"
+    },
+    "key": "wallet_transaction_fees",
+    "__v": 0,
+    "description": "Platform transaction fees",
+    "updatedAt": {
+      "$date": "2025-09-22T14:10:49.662Z"
+    },
+    "value": {
+      "deposit": {
+        "crypto": 0,
+        "fiat": 0
+      },
+      "withdrawal": {
+        "crypto": 0.001,
+        "fiat": 0.02
+      },
+      "trading": 0.001
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68d158e9bcb355fcb09e67bb"
+    },
+    "key": "wallet_limits",
+    "__v": 0,
+    "description": "Wallet transaction limits",
+    "updatedAt": {
+      "$date": "2025-09-22T14:10:49.687Z"
+    },
+    "value": {
+      "demo": {
+        "daily": 1000000,
+        "monthly": 10000000
+      },
+      "real": {
+        "daily": 100000,
+        "monthly": 1000000
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "68d158e9bcb355fcb09e67bc"
+    },
+    "key": "blockchain_networks",
+    "__v": 0,
+    "description": "Supported blockchain networks",
+    "updatedAt": {
+      "$date": "2025-09-22T14:10:49.695Z"
+    },
+    "value": {
+      "ethereum": {
+        "name": "Ethereum",
+        "symbol": "ETH",
+        "chainId": 1
+      },
+      "polygon": {
+        "name": "Polygon",
+        "symbol": "POL",
+        "chainId": 137
+      },
+      "bsc": {
+        "name": "Binance Smart Chain",
+        "symbol": "BNB",
+        "chainId": 56
+      },
+      "solana": {
+        "name": "Solana",
+        "symbol": "SOL",
+        "chainId": null
+      },
+      "tron": {
+        "name": "Tron",
+        "symbol": "TRON",
+        "chainId": null
+      }
+    }
+  }
+]

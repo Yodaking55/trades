@@ -1,0 +1,509 @@
+[
+  {
+    "_id": {
+      "$oid": "68d158edbcb355fcb09e67c2"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55cb"
+    },
+    "__v": 0,
+    "averageTradeSize": 0,
+    "bearishTrades": 0,
+    "bullishTrades": 0,
+    "buyOrdersCount": 0,
+    "buyVolume": 0,
+    "calculatedAt": {
+      "$date": "2025-09-22T14:10:53.770Z"
+    },
+    "currentPrice": 52.8,
+    "highPrice24h": 52.8,
+    "lastUpdated": {
+      "$date": "2025-09-22T14:10:53.770Z"
+    },
+    "likes24h": 0,
+    "lowPrice24h": 52.8,
+    "openPrice24h": 52.8,
+    "priceChange24h": 0,
+    "priceChangePercent24h": 0,
+    "priceHistory": [],
+    "sellOrdersCount": 0,
+    "sellVolume": 0,
+    "sentimentScore": 0,
+    "shares24h": 0,
+    "symbol": "STEVE001",
+    "totalTrades": 0,
+    "totalVolume": 0,
+    "uniqueTraders": 0,
+    "views24h": 0,
+    "volume24h": 0,
+    "volumeChange24h": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d158edbcb355fcb09e67c3"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55cc"
+    },
+    "__v": 0,
+    "averageTradeSize": 0,
+    "bearishTrades": 0,
+    "bullishTrades": 0,
+    "buyOrdersCount": 0,
+    "buyVolume": 0,
+    "calculatedAt": {
+      "$date": "2025-09-22T14:10:53.641Z"
+    },
+    "currentPrice": 41.2,
+    "highPrice24h": 41.2,
+    "lastUpdated": {
+      "$date": "2025-09-22T14:10:53.641Z"
+    },
+    "likes24h": 0,
+    "lowPrice24h": 41.2,
+    "openPrice24h": 41.2,
+    "priceChange24h": 0,
+    "priceChangePercent24h": 0,
+    "priceHistory": [],
+    "sellOrdersCount": 0,
+    "sellVolume": 0,
+    "sentimentScore": 0,
+    "shares24h": 0,
+    "symbol": "STEVE002",
+    "totalTrades": 0,
+    "totalVolume": 0,
+    "uniqueTraders": 0,
+    "views24h": 0,
+    "volume24h": 0,
+    "volumeChange24h": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d158edbcb355fcb09e67c4"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55cd"
+    },
+    "__v": 0,
+    "averageTradeSize": 0,
+    "bearishTrades": 0,
+    "bullishTrades": 0,
+    "buyOrdersCount": 0,
+    "buyVolume": 0,
+    "calculatedAt": {
+      "$date": "2025-09-22T14:10:53.649Z"
+    },
+    "currentPrice": 78.45,
+    "highPrice24h": 78.45,
+    "lastUpdated": {
+      "$date": "2025-09-22T14:10:53.649Z"
+    },
+    "likes24h": 0,
+    "lowPrice24h": 78.45,
+    "openPrice24h": 78.45,
+    "priceChange24h": 0,
+    "priceChangePercent24h": 0,
+    "priceHistory": [],
+    "sellOrdersCount": 0,
+    "sellVolume": 0,
+    "sentimentScore": 0,
+    "shares24h": 0,
+    "symbol": "ELON001",
+    "totalTrades": 0,
+    "totalVolume": 0,
+    "uniqueTraders": 0,
+    "views24h": 0,
+    "volume24h": 0,
+    "volumeChange24h": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d158edbcb355fcb09e67c5"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55ce"
+    },
+    "__v": 0,
+    "averageTradeSize": 0,
+    "bearishTrades": 0,
+    "bullishTrades": 0,
+    "buyOrdersCount": 0,
+    "buyVolume": 0,
+    "calculatedAt": {
+      "$date": "2025-09-22T14:10:53.656Z"
+    },
+    "currentPrice": 63.25,
+    "highPrice24h": 63.25,
+    "lastUpdated": {
+      "$date": "2025-09-22T14:10:53.656Z"
+    },
+    "likes24h": 0,
+    "lowPrice24h": 63.25,
+    "openPrice24h": 63.25,
+    "priceChange24h": 0,
+    "priceChangePercent24h": 0,
+    "priceHistory": [],
+    "sellOrdersCount": 0,
+    "sellVolume": 0,
+    "sentimentScore": 0,
+    "shares24h": 0,
+    "symbol": "BEZOS001",
+    "totalTrades": 0,
+    "totalVolume": 0,
+    "uniqueTraders": 0,
+    "views24h": 0,
+    "volume24h": 0,
+    "volumeChange24h": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d158edbcb355fcb09e67c6"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55cf"
+    },
+    "__v": 0,
+    "averageTradeSize": 0,
+    "bearishTrades": 0,
+    "bullishTrades": 0,
+    "buyOrdersCount": 0,
+    "buyVolume": 0,
+    "calculatedAt": {
+      "$date": "2025-09-22T14:10:53.663Z"
+    },
+    "currentPrice": 35.6,
+    "highPrice24h": 35.6,
+    "lastUpdated": {
+      "$date": "2025-09-22T14:10:53.663Z"
+    },
+    "likes24h": 0,
+    "lowPrice24h": 35.6,
+    "openPrice24h": 35.6,
+    "priceChange24h": 0,
+    "priceChangePercent24h": 0,
+    "priceHistory": [],
+    "sellOrdersCount": 0,
+    "sellVolume": 0,
+    "sentimentScore": 0,
+    "shares24h": 0,
+    "symbol": "GATES001",
+    "totalTrades": 0,
+    "totalVolume": 0,
+    "uniqueTraders": 0,
+    "views24h": 0,
+    "volume24h": 0,
+    "volumeChange24h": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d158edbcb355fcb09e67c7"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d0"
+    },
+    "__v": 0,
+    "averageTradeSize": 0,
+    "bearishTrades": 0,
+    "bullishTrades": 0,
+    "buyOrdersCount": 0,
+    "buyVolume": 0,
+    "calculatedAt": {
+      "$date": "2025-09-22T14:10:53.669Z"
+    },
+    "currentPrice": 29.85,
+    "highPrice24h": 29.85,
+    "lastUpdated": {
+      "$date": "2025-09-22T14:10:53.669Z"
+    },
+    "likes24h": 0,
+    "lowPrice24h": 29.85,
+    "openPrice24h": 29.85,
+    "priceChange24h": 0,
+    "priceChangePercent24h": 0,
+    "priceHistory": [],
+    "sellOrdersCount": 0,
+    "sellVolume": 0,
+    "sentimentScore": 0,
+    "shares24h": 0,
+    "symbol": "TRUMP001",
+    "totalTrades": 0,
+    "totalVolume": 0,
+    "uniqueTraders": 0,
+    "views24h": 0,
+    "volume24h": 0,
+    "volumeChange24h": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d158edbcb355fcb09e67c8"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d1"
+    },
+    "__v": 0,
+    "averageTradeSize": 0,
+    "bearishTrades": 0,
+    "bullishTrades": 0,
+    "buyOrdersCount": 0,
+    "buyVolume": 0,
+    "calculatedAt": {
+      "$date": "2025-09-22T14:10:53.676Z"
+    },
+    "currentPrice": 95.4,
+    "highPrice24h": 95.4,
+    "lastUpdated": {
+      "$date": "2025-09-22T14:10:53.676Z"
+    },
+    "likes24h": 0,
+    "lowPrice24h": 95.4,
+    "openPrice24h": 95.4,
+    "priceChange24h": 0,
+    "priceChangePercent24h": 0,
+    "priceHistory": [],
+    "sellOrdersCount": 0,
+    "sellVolume": 0,
+    "sentimentScore": 0,
+    "shares24h": 0,
+    "symbol": "WARREN001",
+    "totalTrades": 0,
+    "totalVolume": 0,
+    "uniqueTraders": 0,
+    "views24h": 0,
+    "volume24h": 0,
+    "volumeChange24h": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d158edbcb355fcb09e67c9"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d2"
+    },
+    "__v": 0,
+    "averageTradeSize": 0,
+    "bearishTrades": 0,
+    "bullishTrades": 0,
+    "buyOrdersCount": 0,
+    "buyVolume": 0,
+    "calculatedAt": {
+      "$date": "2025-09-22T14:10:53.685Z"
+    },
+    "currentPrice": 44.7,
+    "highPrice24h": 44.7,
+    "lastUpdated": {
+      "$date": "2025-09-22T14:10:53.685Z"
+    },
+    "likes24h": 0,
+    "lowPrice24h": 44.7,
+    "openPrice24h": 44.7,
+    "priceChange24h": 0,
+    "priceChangePercent24h": 0,
+    "priceHistory": [],
+    "sellOrdersCount": 0,
+    "sellVolume": 0,
+    "sentimentScore": 0,
+    "shares24h": 0,
+    "symbol": "OPRAH001",
+    "totalTrades": 0,
+    "totalVolume": 0,
+    "uniqueTraders": 0,
+    "views24h": 0,
+    "volume24h": 0,
+    "volumeChange24h": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d158edbcb355fcb09e67ca"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d3"
+    },
+    "__v": 0,
+    "averageTradeSize": 0,
+    "bearishTrades": 0,
+    "bullishTrades": 0,
+    "buyOrdersCount": 0,
+    "buyVolume": 0,
+    "calculatedAt": {
+      "$date": "2025-09-22T14:10:53.692Z"
+    },
+    "currentPrice": 58.15,
+    "highPrice24h": 58.15,
+    "lastUpdated": {
+      "$date": "2025-09-22T14:10:53.692Z"
+    },
+    "likes24h": 0,
+    "lowPrice24h": 58.15,
+    "openPrice24h": 58.15,
+    "priceChange24h": 0,
+    "priceChangePercent24h": 0,
+    "priceHistory": [],
+    "sellOrdersCount": 0,
+    "sellVolume": 0,
+    "sentimentScore": 0,
+    "shares24h": 0,
+    "symbol": "DISNEY001",
+    "totalTrades": 0,
+    "totalVolume": 0,
+    "uniqueTraders": 0,
+    "views24h": 0,
+    "volume24h": 0,
+    "volumeChange24h": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d158edbcb355fcb09e67cb"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d4"
+    },
+    "__v": 0,
+    "averageTradeSize": 0,
+    "bearishTrades": 0,
+    "bullishTrades": 0,
+    "buyOrdersCount": 0,
+    "buyVolume": 0,
+    "calculatedAt": {
+      "$date": "2025-09-22T14:10:53.699Z"
+    },
+    "currentPrice": 67.3,
+    "highPrice24h": 67.3,
+    "lastUpdated": {
+      "$date": "2025-09-22T14:10:53.699Z"
+    },
+    "likes24h": 0,
+    "lowPrice24h": 67.3,
+    "openPrice24h": 67.3,
+    "priceChange24h": 0,
+    "priceChangePercent24h": 0,
+    "priceHistory": [],
+    "sellOrdersCount": 0,
+    "sellVolume": 0,
+    "sentimentScore": 0,
+    "shares24h": 0,
+    "symbol": "TESLA001",
+    "totalTrades": 0,
+    "totalVolume": 0,
+    "uniqueTraders": 0,
+    "views24h": 0,
+    "volume24h": 0,
+    "volumeChange24h": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d158edbcb355fcb09e67cc"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d5"
+    },
+    "__v": 0,
+    "averageTradeSize": 0,
+    "bearishTrades": 0,
+    "bullishTrades": 0,
+    "buyOrdersCount": 0,
+    "buyVolume": 0,
+    "calculatedAt": {
+      "$date": "2025-09-22T14:10:53.707Z"
+    },
+    "currentPrice": 65000,
+    "highPrice24h": 65000,
+    "lastUpdated": {
+      "$date": "2025-09-22T14:10:53.707Z"
+    },
+    "likes24h": 0,
+    "lowPrice24h": 65000,
+    "openPrice24h": 65000,
+    "priceChange24h": 0,
+    "priceChangePercent24h": 0,
+    "priceHistory": [],
+    "sellOrdersCount": 0,
+    "sellVolume": 0,
+    "sentimentScore": 0,
+    "shares24h": 0,
+    "symbol": "BTC/USDT",
+    "totalTrades": 0,
+    "totalVolume": 0,
+    "uniqueTraders": 0,
+    "views24h": 0,
+    "volume24h": 0,
+    "volumeChange24h": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d158edbcb355fcb09e67cd"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d6"
+    },
+    "__v": 0,
+    "averageTradeSize": 0,
+    "bearishTrades": 0,
+    "bullishTrades": 0,
+    "buyOrdersCount": 0,
+    "buyVolume": 0,
+    "calculatedAt": {
+      "$date": "2025-09-22T14:10:53.713Z"
+    },
+    "currentPrice": 3500,
+    "highPrice24h": 3500,
+    "lastUpdated": {
+      "$date": "2025-09-22T14:10:53.713Z"
+    },
+    "likes24h": 0,
+    "lowPrice24h": 3500,
+    "openPrice24h": 3500,
+    "priceChange24h": 0,
+    "priceChangePercent24h": 0,
+    "priceHistory": [],
+    "sellOrdersCount": 0,
+    "sellVolume": 0,
+    "sentimentScore": 0,
+    "shares24h": 0,
+    "symbol": "ETH/USDT",
+    "totalTrades": 0,
+    "totalVolume": 0,
+    "uniqueTraders": 0,
+    "views24h": 0,
+    "volume24h": 0,
+    "volumeChange24h": 0
+  },
+  {
+    "_id": {
+      "$oid": "68d158edbcb355fcb09e67ce"
+    },
+    "quoteId": {
+      "$oid": "68d158e781b9fd9ae41f55d7"
+    },
+    "__v": 0,
+    "averageTradeSize": 0,
+    "bearishTrades": 0,
+    "bullishTrades": 0,
+    "buyOrdersCount": 0,
+    "buyVolume": 0,
+    "calculatedAt": {
+      "$date": "2025-09-22T14:10:53.720Z"
+    },
+    "currentPrice": 400,
+    "highPrice24h": 400,
+    "lastUpdated": {
+      "$date": "2025-09-22T14:10:53.720Z"
+    },
+    "likes24h": 0,
+    "lowPrice24h": 400,
+    "openPrice24h": 400,
+    "priceChange24h": 0,
+    "priceChangePercent24h": 0,
+    "priceHistory": [],
+    "sellOrdersCount": 0,
+    "sellVolume": 0,
+    "sentimentScore": 0,
+    "shares24h": 0,
+    "symbol": "BNB/USDT",
+    "totalTrades": 0,
+    "totalVolume": 0,
+    "uniqueTraders": 0,
+    "views24h": 0,
+    "volume24h": 0,
+    "volumeChange24h": 0
+  }
+]
